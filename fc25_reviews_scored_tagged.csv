@@ -1,0 +1,862 @@
+recommendationid,review,voted_up,votes_up,votes_funny,playtime_forever,timestamp_created,created_dt,sentiment,sentiment_label,sentiment_matches_vote,date,week,theme
+232801043,i un joc de tata pula,False,0,0,2226,1786707433,2026-08-14 11:37:13,0.0,neutral,False,2026-08-14,2026-08-10,N/A (not negative)
+232800771,Ma Ke Hal Kardim,True,0,0,5332,1786707109,2026-08-14 11:31:49,0.0,neutral,False,2026-08-14,2026-08-10,N/A (not negative)
+232799170,a waste of money,False,0,0,1520,1786705268,2026-08-14 11:01:08,-0.4215,negative,True,2026-08-14,2026-08-10,Monetization / value perception
+232688480,worst game ever the script is crazy,False,0,0,29594,1786573595,2026-08-12 22:26:35,-0.7579,negative,True,2026-08-12,2026-08-10,Other / general complaint
+232651917,I am not able to to any game either kickoff or anyother. After selecting team then it just show loading screen and logo keeps rotating even for 30min. but game doen't start,False,0,0,907,1786537184,2026-08-12 12:19:44,0.0,neutral,False,2026-08-12,2026-08-10,N/A (not negative)
+232649262,one of the worst entries Football game in history,False,0,0,1560,1786534035,2026-08-12 11:27:15,-0.6249,negative,True,2026-08-12,2026-08-10,Other / general complaint
+232565154,"Having to dual boot Windows on my Steam Deck just to get this to even run. Then the actual game, not great.",False,0,1,3205,1786436587,2026-08-11 08:23:07,-0.5096,negative,True,2026-08-11,2026-08-10,Other / general complaint
+232512748,"(Writing this after FC 27 got announced) First of all why are you reading this now ?!? Second of all, this game really was the perfect exemple with everything wrong with modern fifa games as the gameplay was astonishingly random with dumb things happening all the time, P2W ofc, a neglected manger an player career, etc... You all know what i'm mean atp anyway.",False,2,3,18096,1786376145,2026-08-10 15:35:45,-0.7571,negative,True,2026-08-10,2026-08-10,Sequel announcement fatigue
+232320417,"got if for less than 5 bucks a while back on special. its alright, same as every other fifa game. just different players",True,0,0,9872,1786163385,2026-08-08 04:29:45,0.5719,positive,True,2026-08-08,2026-08-03,N/A (not negative)
+232318750,it is a very good game,True,0,1,3555,1786161259,2026-08-08 03:54:19,0.4927,positive,True,2026-08-08,2026-08-03,N/A (not negative)
+232259482,"This game is good for me. I am broke so I am stuck with this game, and I am probably gonna be stuck with this game for a bit. The only thing I play is career mode and let me tell you, it is a roller coaster. Quick sims are always 50/50 but i think it has the essentials of what fc 26 has, and what i do is just download the latest transfer mods and then bang you basically have fc 26. ITS LEGIT THE SAME GAME. I pretty sure you can't buy this game rn but it is great starter to the FC franchise.
+SIDENOTE: Whoever wants to gift me FC 27 I would be delighted. my account name is toadiscool",True,0,1,7767,1786100300,2026-08-07 10:58:20,0.9713,positive,True,2026-08-07,2026-08-03,N/A (not negative)
+232214041,"worst ♥♥♥♥ game ever
+dont buy",False,0,0,4253,1786044138,2026-08-06 19:22:18,0.9287,positive,False,2026-08-06,2026-08-03,N/A (not negative)
+232180285,"This game is fire
+",True,0,0,3190,1786010954,2026-08-06 10:09:14,-0.34,negative,False,2026-08-06,2026-08-03,Other / general complaint
+232144417,this game is ass,False,0,0,253,1785962551,2026-08-05 20:42:31,-0.5423,negative,True,2026-08-05,2026-08-03,Other / general complaint
+232120270,even fortnite is better,False,2,2,399,1785939662,2026-08-05 14:21:02,0.4404,positive,False,2026-08-05,2026-08-03,N/A (not negative)
+232063227,"sry i use vpn tu playing game
+",True,0,0,49947,1785869723,2026-08-04 18:55:23,0.2023,positive,True,2026-08-04,2026-08-03,N/A (not negative)
+232005441,"Terrible, ♥♥♥♥♥♥♥, 0 control of your players under pressure or the ball. EA easily produces some of the most terribly coded sports games I've ever played.",False,0,0,59957,1785800238,2026-08-03 23:37:18,0.9799,positive,False,2026-08-03,2026-08-03,N/A (not negative)
+231982685,Very cool a guy side tackles me i go in the air no card just warning,True,0,0,4392,1785776277,2026-08-03 16:57:57,-0.2516,negative,False,2026-08-03,2026-08-03,Other / general complaint
+231920288,jebo te bo i isus i svi poslanici najgora igra na svetu majku vam mrtvu jebem nikad ne ulazi ako ne zelis nesto da ne slomis jebem vam majku mrtvu svima sve da vam jebem mrs u picku materinu,False,1,0,15547,1785700026,2026-08-02 19:47:06,0.0,neutral,False,2026-08-02,2026-07-27,N/A (not negative)
+231911346,"best game for me guys, just play it",True,0,0,76769,1785691953,2026-08-02 17:32:33,0.765,positive,True,2026-08-02,2026-07-27,N/A (not negative)
+231868586,"Player career mode is a piece of crap. You can choose to just go to whatever club you want, and no monetary transaction takes place, you just leave the club your at for the one you selected. So the club you started at gets nothing for you. Abit of realism in a simulation would be nice, career mode is literally worse then fifa15. What are we paying for? the same game every year with a different font, but its a little worse every year. Unless you wanna pay microtransactions on their ultimate team, like a sucker, maybe that bits good if your into that. EA a joke may they burn in hell fire",False,1,0,705,1785644936,2026-08-02 04:28:56,-0.9187,negative,True,2026-08-02,2026-07-27,Monetization / value perception
+231856423,"i'm a big Fan of Fifa. But last couple years they being bad. Anti Cheat so stupid. Cant even play the game. I got ""this software cannot be used at the same time as the game."" errors. Tried to do evething but still cant play. Wasted my time",True,1,2,13931,1785629133,2026-08-02 00:05:33,-0.9677,negative,False,2026-08-02,2026-07-27,Bugs
+231836464,while ea fc 27 is coming out my poor ass is on this delisted ahh game.... anyways no clue why i play this... closest thing to torture ive ever tried.... anyways it sucks ahh...,False,1,1,7341,1785607951,2026-08-01 18:12:31,-0.9153,negative,True,2026-08-01,2026-07-27,Sequel announcement fatigue
+231816171,W trivela green time.,True,0,0,14612,1785589365,2026-08-01 13:02:45,0.0,neutral,False,2026-08-01,2026-07-27,N/A (not negative)
+231728908,"it is horrible game, only playing it because of a friend. not stable gameplay at all, sometimes errors, bugs, bad connection while playing online, bad optimisation. The random moment of players playing bad and then easily losing because they dont react as they should have, additional time has no sense. 
+
+Also selling new fc 27 while fc 26 has the same price tag is criminal, and 70$ bucks ???? For what? Same graphics, same gameplay, why cant it be as arcade as it was with old fifas, pacing of the game is just crazy, Van Dijk can catch up on Vinicius??? 
+
+Developers dont care about their customers, the pacing of the players makes no sense. The only thing which why in this 2026 year FC is successful is because there are no competitors with licenses for professional clubs and countries. Why would add DLC for FC 26 to pay extra for WC tournament? This is mental. 
+
+I have all my hate towards EA games and FC company, time goes, but quality declines...",False,0,0,16916,1785488852,2026-07-31 09:07:32,-0.9147,negative,True,2026-07-31,2026-07-27,Sequel announcement fatigue
+231719444,This is one of the best consoles game I have ever play I recommended this for gamers who likes football,True,1,0,62800,1785474785,2026-07-31 05:13:05,0.8807,positive,True,2026-07-31,2026-07-27,N/A (not negative)
+231638215,"Such a shame that they keep doing the same thing and I fall for it because of my love for football. 
+Optimization on this game is the worst, EA anticheat causes so many issues even with a good PC.",False,1,0,12790,1785382744,2026-07-30 03:39:04,0.3612,positive,False,2026-07-30,2026-07-27,N/A (not negative)
+231596951,the outcomes of most matches are decided and if the game decides your opponent is going to win it will do anything it can to make you lose,False,2,6,2813,1785339137,2026-07-29 15:32:17,0.2732,positive,False,2026-07-29,2026-07-27,N/A (not negative)
+231570596,"I love free kick
+",True,0,0,1040,1785308044,2026-07-29 06:54:04,0.8176,positive,True,2026-07-29,2026-07-27,N/A (not negative)
+231554494,alright EA take ma money i like this game,True,0,0,31378,1785286224,2026-07-29 00:50:24,0.5423,positive,True,2026-07-29,2026-07-27,N/A (not negative)
+231519180,best game for bros,True,0,0,2029,1785250649,2026-07-28 14:57:29,0.6369,positive,True,2026-07-28,2026-07-27,N/A (not negative)
+231444406,Same copy pasta every year,True,1,0,279,1785164341,2026-07-27 14:59:01,0.0,neutral,False,2026-07-27,2026-07-27,N/A (not negative)
+231424987,Best football game after fc 26.,True,0,0,189,1785142459,2026-07-27 08:54:19,0.6369,positive,True,2026-07-27,2026-07-27,N/A (not negative)
+231373861,"Its fifa, its not as bad as 26",True,0,0,5980,1785084271,2026-07-26 16:44:31,0.431,positive,True,2026-07-26,2026-07-20,N/A (not negative)
+231362397,"Buy this game at august with discount
+New FC came out
+Doesn't have money
+play for whole year while everyone play New FC
+Play until august next year
+New FC showed up
+Buy next Last FC at discount price
+Repeat for eternity
+
+
+Love the recycle 9/10",True,0,0,4825,1785074749,2026-07-26 14:05:49,0.7884,positive,True,2026-07-26,2026-07-20,N/A (not negative)
+231252434,loving fifa since 2012,True,0,0,1917,1784952634,2026-07-25 04:10:34,0.5994,positive,True,2026-07-25,2026-07-20,N/A (not negative)
+231249883,"I don't want anyone getting nostalgic over this one
+
+25 is horrifically unoptimized making playing extremely annoying and stuttery, and player/manager career is bloated with filler content that does little to nothing not to mention it is more cutscene than gameplay, the menus and UI are clunky, slow and hard to navigate 
+
+Screw this game, just go pirate the older fifa games",False,1,0,1664,1784949568,2026-07-25 03:19:28,-0.7972,negative,True,2026-07-25,2026-07-20,Performance / optimization
+231249263,"worst fifa ive ever played
+
+im just saying this 3 years later",False,1,0,169,1784948802,2026-07-25 03:06:42,-0.4019,negative,True,2026-07-25,2026-07-20,Other / general complaint
+231239832,"♥♥♥♥ THIS DUMBASS MONEYHUNGRY ASS ♥♥♥♥♥ ASS ♥♥♥♥♥♥♥ GAME ♥♥♥♥ EA ♥♥♥♥ EVERY SINGLE ONE OF YOU ♥♥♥♥♥♥♥ ♥♥♥♥♥♥♥ WHO WOEKED ON THIS ♥♥♥♥♥♥ GAME, IT IS A LUMP OF ♥♥♥♥♥♥♥ ♥♥♥♥ PURE DONKEY ASS ♥♥♥♥♥♥♥ BALLSWEAT TIER ♥♥♥♥ YOU AND LETS NOT FORGWT FIFA ASWELL AS THEY ARE ALSO PIECES  OF ♥♥♥♥ THE BIGGEWST ONE BEIUNG GIANNI ♥♥♥♥♥-FANTINIO, NEVER PLAYING ANOTHER ONE OFG HYOYR ♥♥♥♥♥♥ GAME EVER ♥♥♥♥♥♥♥ AGAIN, IF BEING PEGGED FOR A WHOLE YEAR STRAIGHT WAS AN OPTION, TRUST ME I WOULD BE GETTING PEGGED RIGHT ♥♥♥♥♥♥♥ NOW, GOOD ♥♥♥♥♥♥♥♥ BYE. (INSERT MIDDLE FINGER)",False,1,1,16143,1784937071,2026-07-24 23:51:11,0.9999,positive,False,2026-07-24,2026-07-20,N/A (not negative)
+231236485,"One of the very best versions of Fifa/FC, as I still come back to it.",True,0,0,105386,1784933133,2026-07-24 22:45:33,0.6697,positive,True,2026-07-24,2026-07-20,N/A (not negative)
+231218756,"it has great gameplay, theres alot of things you can do, and the career mode is super fun to do.",True,0,0,16120,1784916480,2026-07-24 18:08:00,0.9062,positive,True,2026-07-24,2026-07-20,N/A (not negative)
+231203210,nice game even do i have no money to buy the fc27 but if anyone want to gift it my name on steam is taclobgzer,True,0,4,5888,1784903118,2026-07-24 14:25:18,0.6808,positive,True,2026-07-24,2026-07-20,N/A (not negative)
+231191183,fix the ♥♥♥♥ ass game lag,False,0,0,1508,1784890909,2026-07-24 11:01:49,0.9169,positive,False,2026-07-24,2026-07-20,N/A (not negative)
+231188787,"(+) Finally intro match is back ! Many improved here, new feature and smooth. The news more interactive, then development and youth squad better this one. And i loved the songs list!
+(-) Like usually the begin always lagging, still not optimization. FC iq here is good, the players more active but i cant move the players in formation like what i want. its so dissappointed
+
+RATE : 7.5/10",True,1,0,10321,1784887987,2026-07-24 10:13:07,0.906,positive,True,2026-07-24,2026-07-20,N/A (not negative)
+231183221,"best fifa game till date 
+",True,0,0,7050,1784880463,2026-07-24 08:07:43,0.6369,positive,True,2026-07-24,2026-07-20,N/A (not negative)
+231178724,bad because i cant play anymore,True,0,0,2181,1784873976,2026-07-24 06:19:36,-0.6742,negative,False,2026-07-24,2026-07-20,Other / general complaint
+231171666,"Um dos melhores fifas que joguei, os gráficos deixam o jogo mais liso e ao mesmo tempo são totalmente acessíveis ao pc de cada um, muito bom de jogar
+",True,0,0,30016,1784864176,2026-07-24 03:36:16,0.0,neutral,False,2026-07-24,2026-07-20,N/A (not negative)
+231151326, slightly better than previous game but still very very an stable ♥♥♥♥ you EA,False,2,0,13037,1784840730,2026-07-23 21:05:30,0.9861,positive,False,2026-07-23,2026-07-20,N/A (not negative)
+231133036,fun 100%      rage 101%,True,1,0,7421,1784824691,2026-07-23 16:38:11,-0.0772,negative,False,2026-07-23,2026-07-20,Other / general complaint
+231101573,very good game to show levels to ur friend,True,0,0,3505,1784789331,2026-07-23 06:48:51,0.7501,positive,True,2026-07-23,2026-07-20,N/A (not negative)
+231070278,New Title Same $h!t,False,1,0,11421,1784749171,2026-07-22 19:39:31,0.0,neutral,False,2026-07-22,2026-07-20,N/A (not negative)
+230975604,"the games is good, unfortunately the license games did not have all the country team and all club. And when i play on Mycareer MODE, i press on team sheet because i wanna change the strategy.BUT the game did show the screen it stuck. PLEASE EA FIX THISSSS!
+",False,2,2,5542,1784638369,2026-07-21 12:52:49,0.6399,positive,False,2026-07-21,2026-07-20,N/A (not negative)
+230918738,"the gsmeplay is too good
+",True,1,0,7987,1784566638,2026-07-20 16:57:18,0.4404,positive,True,2026-07-20,2026-07-20,N/A (not negative)
+230918380,"this game is bad ass i love this game 
+",True,1,0,4758,1784566273,2026-07-20 16:51:13,0.8481,positive,True,2026-07-20,2026-07-20,N/A (not negative)
+230892540,"looks liks fc 25 lite 
+
+no brazil no neymar tf is this ♥♥♥♥",False,0,1,4830,1784535691,2026-07-20 08:21:31,0.9601,positive,False,2026-07-20,2026-07-20,N/A (not negative)
+230744722,Terrible scripted ♥♥♥♥ ass game do not play it,False,1,0,11893,1784367364,2026-07-18 09:36:04,0.8797,positive,False,2026-07-18,2026-07-13,N/A (not negative)
+230719122,"Game is broken and unplayable. Don't buy this trash or anything by EA. I literally cannot play the game and no refund was offered. Much of the 20 hours I ""played"" the game were spent trying fixes. I explained in my Steam claim for a refund that I've bought EA games for 30+ years - but no - not even a response from a human. I'd played 2 hours so it doesn't matter that I can't play anymore, apparently. Despicable.",False,0,0,1223,1784332958,2026-07-18 00:02:38,-0.6403,negative,True,2026-07-18,2026-07-13,Other / general complaint
+230677727,"op in the chat
+",True,0,0,1400,1784292148,2026-07-17 12:42:28,0.0,neutral,False,2026-07-17,2026-07-13,N/A (not negative)
+230669204,amazing to play with friends,True,0,0,2749,1784281468,2026-07-17 09:44:28,0.8519,positive,True,2026-07-17,2026-07-13,N/A (not negative)
+230626939,the game is so fun i was having fun,True,0,0,278,1784228685,2026-07-16 19:04:45,0.8196,positive,True,2026-07-16,2026-07-13,N/A (not negative)
+230626353,HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH,True,0,0,1661,1784228085,2026-07-16 18:54:45,0.0,neutral,False,2026-07-16,2026-07-13,N/A (not negative)
+230600040,"very cool the manager,player career is so perfect!!",True,0,0,6445,1784202668,2026-07-16 11:51:08,0.8368,positive,True,2026-07-16,2026-07-13,N/A (not negative)
+230568287,HHAAAALLLLAAAAAAAAAAANNNDDDDD!!!!!!!,True,0,1,4371,1784157378,2026-07-15 23:16:18,0.0,neutral,False,2026-07-15,2026-07-13,N/A (not negative)
+230530661,other than the ♥♥♥♥♥♥♥♥♥♥♥♥ everything is mostly good,True,0,0,3156,1784120792,2026-07-15 13:06:32,0.9954,positive,True,2026-07-15,2026-07-13,N/A (not negative)
+230461241,"online mode = ass
+offline mode = good",True,0,0,5818,1784040790,2026-07-14 14:53:10,-0.2732,negative,False,2026-07-14,2026-07-13,Other / general complaint
+230438905,"this is the best football game in the world
+
+
+
+",True,0,0,9660,1784014897,2026-07-14 07:41:37,0.6369,positive,True,2026-07-14,2026-07-13,N/A (not negative)
+230416453,I liked how it replicated the atmosphere of a football field realistically and how the controls are simple yet affective but I didn't like how it was laggy at certain points even when I have turned down the graphics.,True,0,0,2806,1783984174,2026-07-13 23:09:34,0.2228,positive,True,2026-07-13,2026-07-13,N/A (not negative)
+230377118,kinda raigbaits you sometimes but overall when i played it it was good,True,1,0,22140,1783946013,2026-07-13 12:33:33,0.7876,positive,True,2026-07-13,2026-07-13,N/A (not negative)
+230355169,not good game bug very hihg main pagal ho main ka bawas game laya kyu pase babaad mchod,False,1,0,1038,1783916318,2026-07-13 04:18:38,-0.3412,negative,True,2026-07-13,2026-07-13,Bugs
+230301076,"might be my fav FC game, the game actually feels like a casual 8.5/10 football game, if ur looking which FC game to buy, i reccomend FC25, dont buy FC26, FC26 feels weirdly different, the kick off menu kinda looks sci-fi theme which i dont like, and the AI in FC26 is too competetive, FC25 does also have couple problems but still better then FC26, so i reccomend",True,1,2,3438,1783865617,2026-07-12 14:13:37,0.6117,positive,True,2026-07-12,2026-07-06,N/A (not negative)
+230274299,"Making Ultimate team apart of the steam achievements is criminal.  Also pay other corrupt company for the name back.  As if you dont make money
+
+1/10",False,0,0,25251,1783837270,2026-07-12 06:21:10,-0.5859,negative,True,2026-07-12,2026-07-06,Monetization / value perception
+230254080,press l1 and r1 any direction then you're bojan,True,0,0,8280,1783812442,2026-07-11 23:27:22,0.0,neutral,False,2026-07-11,2026-07-06,N/A (not negative)
+230205149,"Trash Game, poorly optimize and keep stuttering",False,1,0,1173,1783770252,2026-07-11 11:44:12,0.2263,positive,False,2026-07-11,2026-07-06,N/A (not negative)
+230203925,this game is slow but i also love it,True,0,0,6334,1783768977,2026-07-11 11:22:57,0.7783,positive,True,2026-07-11,2026-07-06,N/A (not negative)
+230155387,"
+---{ Graphics }---
+☐ You forget what reality is
+☐ Beautiful
+☑ Good
+☐ Decent
+☐ Bad
+☐ Don‘t look too long at it
+☐ MS-DOS
+
+---{ Gameplay }---
+☐ Very good
+☐ Good
+☐ It's just gameplay
+☑ Mehh
+☐ Watch paint dry instead
+☐ Just don't
+
+---{ Audio }---
+☐ Eargasm
+☐ Very good
+☑ Good
+☐ Not too bad
+☐ Bad
+☐ I'm now deaf
+
+---{ Audience }---
+☐ Kids
+☑ Teens
+☑ Adults
+☐ Grandma
+
+---{ PC Requirements }---
+☐ Check if you can run paint
+☐ Potato
+☐ Decent
+☑ Fast
+☐ Rich boi
+☐ Ask NASA if they have a spare computer
+
+---{ Game Size }---
+☐ Floppy Disk
+☐ Old Fashioned
+☐ Workable
+☑ Big
+☐ Will eat 15% of your 1TB hard drive
+☐ You will want an entire hard drive to hold it
+☐ You will need to invest in a black hole to hold all the data
+
+---{ Difficulty }---
+☐ Just press 'W'
+☐ Easy
+☑ Easy to learn / Hard to master
+☐ Significant brain usage
+☐ Difficult
+☐ Dark Souls
+
+---{ Grind }---
+☐ Nothing to grind
+☐ Only if u care about leaderboards/ranks
+☐ Isn't necessary to progress
+☑ Average grind level
+☐ Too much grind
+☐ You'll need a second life for grinding
+
+---{ Story }---
+☑ No Story
+☐ Some lore
+☐ Average
+☐ Good
+☐ Lovely
+☐ It'll replace your life
+
+---{ Game Time }---
+☐ Long enough for a cup of coffee
+☐ Short
+☑ Average
+☐ Long
+☐ To infinity and beyond
+
+---{ Price }---
+☐ It's free!
+☐ Worth the price
+☐ If it's on sale
+☐ If u have some spare money left
+☐ Not recommended
+☑ You could also just burn your money
+
+---{ Bugs }---
+☐ Never heard of
+☐ Minor bugs
+☐ Can get annoying
+☐ ARK: Survival Evolved
+☑ The game itself is a big terrarium for bugs
+
+---{ ? / 10 }---
+☐ 1
+☐ 2
+☑ 3
+☐ 4
+☐ 5
+☐ 6
+☐ 7
+☐ 8
+☐ 9
+☐ 10
+
+---{ Author }---
+☑ https://vojtastruhar.github.io/steam-review-template 
+",False,0,0,14098,1783716132,2026-07-10 20:42:12,0.978,positive,False,2026-07-10,2026-07-06,N/A (not negative)
+230131992,Argentina will win the World Cup 2026!,True,0,0,1510,1783697630,2026-07-10 15:33:50,0.6239,positive,True,2026-07-10,2026-07-06,N/A (not negative)
+230051254,i hate this game it sucks,False,0,0,266,1783620542,2026-07-09 18:09:02,-0.7351,negative,True,2026-07-09,2026-07-06,Other / general complaint
+230039914,i guess fifa 23 was most perfect same game every year but still happy to have 25 not switching to 26,True,0,0,7100,1783612851,2026-07-09 16:00:51,0.8199,positive,True,2026-07-09,2026-07-06,N/A (not negative)
+229970816,zebere vam to mentalne zdravie,True,0,0,4592,1783543149,2026-07-08 20:39:09,0.0,neutral,False,2026-07-08,2026-07-06,N/A (not negative)
+229857242,"i wasted 51 hrs on this game. very fun experience with friends. XD 
+",True,0,0,5179,1783437092,2026-07-07 15:11:32,0.8412,positive,True,2026-07-07,2026-07-06,N/A (not negative)
+229856729,♥♥♥♥♥♥♥ WASTED OF MONEY BUY THIS GAME LAST YEAR.,False,1,0,9175,1783436662,2026-07-07 15:04:22,0.9808,positive,False,2026-07-07,2026-07-06,N/A (not negative)
+229827381,i mean its good but not the money worth,True,0,0,356,1783404605,2026-07-07 06:10:05,-0.0127,neutral,False,2026-07-07,2026-07-06,N/A (not negative)
+229820077,i liked this one a lot. crassh a lot but less trhan fc26,True,0,0,93745,1783394846,2026-07-07 03:27:26,0.2263,positive,True,2026-07-07,2026-07-06,N/A (not negative)
+229804611,it let u play the game at the price of ur sanity and a piece of ur soul,False,0,0,8336,1783376867,2026-07-06 22:27:47,0.34,positive,False,2026-07-06,2026-07-06,N/A (not negative)
+229768412,"worst in game settings i cant unlock more then 60hz when i have a 240hz monitor because of that my fps drops 
+",False,1,0,2827,1783346036,2026-07-06 13:53:56,-0.6249,negative,True,2026-07-06,2026-07-06,Performance / optimization
+229761234,to be honest it is a bit choppy and poorly optimized but it is fun specially the career mode,True,0,0,8090,1783339155,2026-07-06 11:59:15,0.8225,positive,True,2026-07-06,2026-07-06,N/A (not negative)
+229754237,"It is alright, only good to play with friends for killing some time though even better games exists for that. But not the worst game to play if you don't play online and just to enjoy with friends",False,1,0,4416,1783330955,2026-07-06 09:42:35,0.9577,positive,False,2026-07-06,2026-07-06,N/A (not negative)
+229742793,Awesome Experience!,True,0,0,6043,1783314988,2026-07-06 05:16:28,0.6588,positive,True,2026-07-06,2026-07-06,N/A (not negative)
+229711656,Tried playing it again but it just isn't any fun.,False,0,0,1237,1783281329,2026-07-05 19:55:29,-0.4859,negative,True,2026-07-05,2026-06-29,Other / general complaint
+229703886,"es lo mismo, EPICO",True,0,0,19,1783275634,2026-07-05 18:20:34,0.0,neutral,False,2026-07-05,2026-06-29,N/A (not negative)
+229699064,Fantastic game...!!,True,0,0,3046,1783272048,2026-07-05 17:20:48,0.6351,positive,True,2026-07-05,2026-06-29,N/A (not negative)
+229660433,"good fifa game
+",True,0,0,3123,1783239734,2026-07-05 08:22:14,0.4404,positive,True,2026-07-05,2026-06-29,N/A (not negative)
+229565028,"Messy UI.
+Too much ♥♥♥♥♥ and over inflated menus.
+Doesn't play on the steam deck.
+Boring gameplay.
+
+Just no. The last FIFA I had was 07 which felt fun and straight to the point.
+I wanted a football game that played on the Steamdeck but it this does not.
+
+The fact they remove older games from the store just shows that they don't innovate and are scared people would just buy the older ones. not to mention that sweet loot box money all these clows shell out for.",False,3,1,31,1783147551,2026-07-04 06:45:51,0.8438,positive,False,2026-07-04,2026-06-29,N/A (not negative)
+229546124,TO MUCH STUCK ON LOADING SCREEN.,False,0,0,875,1783125009,2026-07-04 00:30:09,-0.25,negative,True,2026-07-04,2026-06-29,Other / general complaint
+229514514,"this game is pure trash., no match intro in player mode",False,0,0,2317,1783096599,2026-07-03 16:36:39,-0.296,negative,True,2026-07-03,2026-06-29,Other / general complaint
+229503991,"Nice game yhe fotbal
+",True,0,0,23207,1783088181,2026-07-03 14:16:21,0.4215,positive,True,2026-07-03,2026-06-29,N/A (not negative)
+229498129,waste of time fifa 22 better,False,0,0,19105,1783083367,2026-07-03 12:56:07,0.0258,neutral,False,2026-07-03,2026-06-29,N/A (not negative)
+229491109,"THe game was working at first then I begin to see a colorful screens and I was not able to play. I was not able to have a refund as I was past 2h rule so I reached the support on EA and Steam but it's still not working, it was a bad deal.",False,0,0,1221,1783076273,2026-07-03 10:57:53,-0.6223,negative,True,2026-07-03,2026-06-29,Other / general complaint
+229405348,"I dont what happen, but my stick disconnected and after i connected again, the game broke. + It's just copy paste from EAFC 2024.",False,0,0,3704,1782989967,2026-07-02 10:59:27,-0.5719,negative,True,2026-07-02,2026-06-29,Other / general complaint
+229388788,dont play with jews,False,0,0,11169,1782969208,2026-07-02 05:13:28,-0.2584,negative,True,2026-07-02,2026-06-29,Other / general complaint
+229371623,"never play with le salty, he deserves a fate worse than death",False,0,0,4898,1782949083,2026-07-01 23:38:03,-0.8416,negative,True,2026-07-01,2026-06-29,Other / general complaint
+229318756,adwdd FWEafdwsedwsfrtgwTG,True,0,0,2570,1782903010,2026-07-01 10:50:10,0.0,neutral,False,2026-07-01,2026-06-29,N/A (not negative)
+229306037,"good game, pretty enjoyable",True,0,0,9766,1782887276,2026-07-01 06:27:56,0.8402,positive,True,2026-07-01,2026-06-29,N/A (not negative)
+229288104,very oogly boogly cool,True,0,0,1421,1782865504,2026-07-01 00:25:04,0.3744,positive,True,2026-07-01,2026-06-29,N/A (not negative)
+229156261,"Just skip this one, the goal keepers in this game are trash, it's very easy to score a goal, just get FC 26.",False,4,1,2183,1782743271,2026-06-29 14:27:51,0.4927,positive,False,2026-06-29,2026-06-29,N/A (not negative)
+229143644,Ultimate team is fun,True,0,0,14429,1782732365,2026-06-29 11:26:05,0.5106,positive,True,2026-06-29,2026-06-29,N/A (not negative)
+229079437,"Where is the Switzerland or Japan national team ?
+I don't wanna play with those mainstream national team.
+
+About gameplay, I prefer Fifa 2006.
+
+About graphics, seems very unnatural and robotic.",False,33,6,781,1782667444,2026-06-28 17:24:04,-0.2584,negative,True,2026-06-28,2026-06-22,Gameplay quality
+229075835,"Really good FC to be fair, balanced mechanics towards the end-game and kind of enjoyable.",True,1,0,7753,1782664941,2026-06-28 16:42:21,0.7964,positive,True,2026-06-28,2026-06-22,N/A (not negative)
+229064242,not very good game its a fc game so they only want ur money and its bodycheaks,False,1,0,7062,1782657077,2026-06-28 14:31:17,-0.2638,negative,True,2026-06-28,2026-06-22,Monetization / value perception
+229062576,"EA Sports FC 25 successfully refines my virtual football experience by striking a deeply satisfying balance between tactical depth and fluid, realistic mechanical execution. The introduction of revamped tactical frameworks completely alters how I approach the pace of play, forcing me to develop a much better understanding of open space, defensive lines, and team positioning on the pitch. This systemic depth makes my build-up play feel incredibly rewarding, especially when I manage to unlock stubborn defensive blocks through patient, precise passing sequences that mirror real-world tactical masterclasses. What really keeps me coming back is the sheer uniqueness of the gameplay loop, alongside the massive evolution of the career mode. I spend hours immersed in the player development menus, customizing specific roles for my squad and navigating complex chemistry webs to get the absolute most out of my team. The overall visual presentation is heavily elevated by authentic match-day audio, and I love how it captures the deafening roar of the stadiums and the distinct, rhythmic sounds of on-pitch action. Backed by extensive licensing and gorgeous, hyper-detailed stadium designs, the game gives me a football simulation that truly captures the high-stakes prestige and tactical beauty of the modern global game.",True,0,0,8747,1782655905,2026-06-28 14:11:45,0.9804,positive,True,2026-06-28,2026-06-22,N/A (not negative)
+229045896,"I've been playing this game in career managerial mode for months, recently it's stopped launching and despite repeated reinstalls, it's buggered.
+
+I remember when EA were a half decent company. Those days are long gone.
+
+Don't buy this game, it becomes unusable.",False,8,0,16599,1782642024,2026-06-28 10:20:24,-0.0258,neutral,False,2026-06-28,2026-06-22,N/A (not negative)
+228998610,"Same Game every year.
+I still buy it every year.",True,0,0,9050,1782593618,2026-06-27 20:53:38,0.0,neutral,False,2026-06-27,2026-06-22,N/A (not negative)
+228969142,"absolutely trash gameplay from EA, too many glitches and i still manage to abuse some of thems <3",False,1,0,68819,1782571632,2026-06-27 14:47:12,-0.3182,negative,True,2026-06-27,2026-06-22,Bugs
+228951345,"bad game but i am addicted to it so i have to buy every Verizon of it so yes , it depend on luck , glitchs and your money .",False,0,0,30439,1782557125,2026-06-27 10:45:25,0.817,positive,False,2026-06-27,2026-06-22,N/A (not negative)
+228930755,"i broke 3 controlers because of thiss game i recomend alot
+",True,0,0,9122,1782534581,2026-06-27 04:29:41,-0.4215,negative,False,2026-06-27,2026-06-22,Other / general complaint
+228921549,"Reflecting on this game, I just realize how much worse FC26 was. FC25 was way better, no one is buying it anymore but I recommend.",True,14,1,31939,1782524300,2026-06-27 01:38:20,0.3716,positive,True,2026-06-27,2026-06-22,N/A (not negative)
+228902918,előzetes játékokhoz képest nem volt olyan rossz.,True,0,0,16504,1782505446,2026-06-26 20:24:06,0.0,neutral,False,2026-06-26,2026-06-22,N/A (not negative)
+228887666,Carrer mode is ahh and thats the only good thing that was in previous games,False,1,0,49,1782492984,2026-06-26 16:56:24,0.4404,positive,False,2026-06-26,2026-06-22,N/A (not negative)
+228832034,Good game. I enjoyed playing it. The gameplay is fun and the graphics are nice.,True,0,0,5736,1782433704,2026-06-26 00:28:24,0.9201,positive,True,2026-06-26,2026-06-22,N/A (not negative)
+228797271,cant launch the damn game after 120 hours,False,0,0,7606,1782400931,2026-06-25 15:22:11,0.3089,positive,False,2026-06-25,2026-06-22,N/A (not negative)
+228770766,"this game is absolute cinema, its just amazing",True,0,0,10612,1782370252,2026-06-25 06:50:52,0.5859,positive,True,2026-06-25,2026-06-22,N/A (not negative)
+228768747,"EA SPORTS FC 25 has been a very enjoyable football game for me. The overall gameplay feels smooth, responsive, and fun to play. Passing, shooting, dribbling, and player movement all feel good, and I have spent many enjoyable hours playing tournaments and different game modes.
+
+One thing I did not like is that the Brazil national team is not fully available in Tournament Mode, which was disappointing because I enjoy playing international competitions. However, this did not stop me from enjoying the game overall.
+
+What I appreciate most is EA's pricing strategy. Every year, the latest FC games become available at very affordable prices during sales, allowing more players to enjoy them. I bought FC 25 for only ₹200 during a sale, which was incredible value for money.
+
+For the price I paid, I have absolutely no complaints. The gameplay is enjoyable, the content is good, and I have had a great time with it. If you are looking for a fun football game at a discounted price, FC 25 is definitely worth picking up.
+
+Verdict: Recommended.",True,0,0,1010,1782367047,2026-06-25 05:57:27,0.9943,positive,True,2026-06-25,2026-06-22,N/A (not negative)
+228758984,"colors are very bad, ai sucks, choppy gameplay , fifa had a fall off for sure",False,0,0,5956,1782353283,2026-06-25 02:08:03,-0.6436,negative,True,2026-06-25,2026-06-22,Gameplay quality
+228754288,jeg ♥♥♥♥♥ hader det,False,0,0,5052,1782346982,2026-06-25 00:23:02,0.9719,positive,False,2026-06-25,2026-06-22,N/A (not negative)
+228751974,EA keeps buggin their own old games,False,1,0,29826,1782343825,2026-06-24 23:30:25,0.0,neutral,False,2026-06-24,2026-06-22,N/A (not negative)
+228744564,Super fun and has a decent story mode,True,0,0,24409,1782335188,2026-06-24 21:06:28,0.802,positive,True,2026-06-24,2026-06-22,N/A (not negative)
+228697528,"it great i love it
+",True,0,0,2230,1782287339,2026-06-24 07:48:59,0.8519,positive,True,2026-06-24,2026-06-22,N/A (not negative)
+228687680,so many bugs that make u stuck in a certain screen display that u cant do anything to,False,0,0,11623,1782271992,2026-06-24 03:33:12,0.0258,neutral,False,2026-06-24,2026-06-22,N/A (not negative)
+228681227,This game is cool beans yo,True,0,0,491,1782262241,2026-06-24 00:50:41,0.3182,positive,True,2026-06-24,2026-06-22,N/A (not negative)
+228676119,"I mean if you told me I'd just be kicking a ball around a fiel- pitch the whole game, maybe I WOULDNT have spent 60 bucks on this",True,1,1,2462,1782255546,2026-06-23 22:59:06,0.0,neutral,False,2026-06-23,2026-06-22,N/A (not negative)
+228660756,very nice i beat my cousin 20-0,True,0,0,2411,1782239394,2026-06-23 18:29:54,0.4754,positive,True,2026-06-23,2026-06-22,N/A (not negative)
+228603747,Always freeze on start up!!!!!!!!!!!,False,2,0,874,1782169633,2026-06-22 23:07:13,0.3331,positive,False,2026-06-22,2026-06-22,N/A (not negative)
+228576055,Gameplay is absolutely ruined due to microstuttering. Volta is also removed from this edition which was always fun to have Fifa and Fifa street together in one game.,False,0,0,2111,1782142700,2026-06-22 15:38:20,-0.024,neutral,False,2026-06-22,2026-06-22,N/A (not negative)
+228572450,wasting time at class with the boys,True,0,0,8253,1782139552,2026-06-22 14:45:52,-0.4019,negative,False,2026-06-22,2026-06-22,Other / general complaint
+228528577,"I think this is the FIFA/FC game I played the least in my life, but not because I didn't like it, but because I lost a bit interest in football in general in the last year or two.
+
+The game is quite similar to FC24, which was similar to FIFA23, and so on, so I don't think the game is better or worse than the previous ones. Nevertheless, they sometimes remove features or change something I used to enjoy.
+
+7.3/10",True,6,0,4608,1782081975,2026-06-21 22:46:15,0.623,positive,True,2026-06-21,2026-06-15,N/A (not negative)
+228519813,I saw a fenomenon somebody used X to pass the ball i dont think it is normal for that to happen,True,0,0,2022,1782072923,2026-06-21 20:15:23,0.0,neutral,False,2026-06-21,2026-06-15,N/A (not negative)
+228489093,i did not even played an hour its my cousins,True,0,0,4094,1782046638,2026-06-21 12:57:18,-0.2584,negative,False,2026-06-21,2026-06-15,Other / general complaint
+228479443,"like it
+buy it 
+ultimate team",True,0,0,2352,1782036687,2026-06-21 10:11:27,0.3612,positive,True,2026-06-21,2026-06-15,N/A (not negative)
+228478026,very                                                                                                                                                                                                                f                              u                                    n,True,0,0,9371,1782035061,2026-06-21 09:44:21,0.0,neutral,False,2026-06-21,2026-06-15,N/A (not negative)
+228446315,"Shockingly bad!!!  Constant crashes & loads of bugs...  not one good thing to say about the game.  I asked for a refund inside of 2 hour mark and well inside of 2 week window but got no reply from Steam.  When I chased the refund, all I got was automated messages from Steam saying they cannot refund me as I have had the game for more than 2 weeks, yet it was Steam who delayed the refund for that length of time.  Since Steam refused to give me a refund for the game I decided to keep trying with the game in the hopes that I could get it to work properly but it is so bad I am just going to uninstall it.  Definitely won't be buying another FC game again.",False,0,0,586,1781994592,2026-06-20 22:29:52,-0.8901,negative,True,2026-06-20,2026-06-15,Performance / optimization
+228444095,"the game doesn't even work, all my hours are from when the game worked
+
+now it corrupts for no reason and theres no other solution other than formatting and praying",False,1,0,828,1781992227,2026-06-20 21:50:27,-0.4333,negative,True,2026-06-20,2026-06-15,Performance / optimization
+228374663,Feel like these games are more showy and look cooler but i prefer the older versions. Simple fact i cant play or manage the Mexican league made me regret buying this game.,False,0,0,2437,1781920074,2026-06-20 01:47:54,-0.6709,negative,True,2026-06-20,2026-06-15,Other / general complaint
+228318242,Jude Bellingham <3,True,1,0,96,1781861601,2026-06-19 09:33:21,0.4404,positive,True,2026-06-19,2026-06-15,N/A (not negative)
+228287214,It won’t work 0 star,False,0,0,361,1781820454,2026-06-18 22:07:34,0.0,neutral,False,2026-06-18,2026-06-15,N/A (not negative)
+228286741,not again another fifa just make one and upodate ot every year but it was cool,False,0,0,6305,1781819929,2026-06-18 21:58:49,0.4497,positive,False,2026-06-18,2026-06-15,N/A (not negative)
+228241993,NO lag issue smooth gameplay the movements good the best fifa BETTER than 26 XD,True,2,0,2415,1781775541,2026-06-18 09:39:01,0.9483,positive,True,2026-06-18,2026-06-15,N/A (not negative)
+228198816,"👍 Recommended
+
+This is my first football game, so I don't have older titles to compare it with. As a newcomer, I've been having a great time with FC 25. The gameplay feels fun, the graphics are impressive, and there are plenty of modes to keep me entertained.
+
+Career Mode and Ultimate Team have given me lots to explore, and even though I'm still learning the mechanics, every match feels exciting. There are some issues here and there, but overall I've enjoyed the experience a lot.
+
+If you're new to football games like I was, FC 25 is a really fun starting point.
+
+Hours played: Worth every hour so far ⚽
+",True,1,0,2115,1781721016,2026-06-17 18:30:16,0.9803,positive,True,2026-06-17,2026-06-15,N/A (not negative)
+228151844,yes this game is awesome and defence are very good,True,0,0,7608,1781668247,2026-06-17 03:50:47,0.8858,positive,True,2026-06-17,2026-06-15,N/A (not negative)
+228136163,Diabolical Gameplay,False,0,0,5905,1781648917,2026-06-16 22:28:37,0.0,neutral,False,2026-06-16,2026-06-15,N/A (not negative)
+228128341,"Can't even start the freaking game after the recent anti-cheat engine update. Used to battle with the stupid EA launcher just to start the game, and now this?? Are you kidding me?? Would not recommend this junk to anyone.",False,0,0,1118,1781640850,2026-06-16 20:14:10,-0.8878,negative,True,2026-06-16,2026-06-15,Other / general complaint
+228099473,that's a good game!,True,0,0,6269,1781615723,2026-06-16 13:15:23,0.4926,positive,True,2026-06-16,2026-06-15,N/A (not negative)
+228097925,aaaaaaaaaaaaaaaaaaaaaaaaaah,True,0,0,17401,1781614127,2026-06-16 12:48:47,0.0,neutral,False,2026-06-16,2026-06-15,N/A (not negative)
+228088500,"this game is good when you didn't played the last series (FC 24), you know EA been quite poor on updating a new feature, because their competitor wich is PES or as we know now named Efootball losing their player because of their decision to change the game engine to UE, and every year now FIFA (FC) series will upload their game with just a minor change, it will be just another season with newest patch with the same price as the previous game. EA need some competitor to humble them.",True,1,0,4431,1781602576,2026-06-16 09:36:16,-0.6284,negative,False,2026-06-16,2026-06-15,Other / general complaint
+228059449,"if im honest,compared to ea fc 26 this ea is actually enjoyable,carrer mode isnt that bad,except for national call ups,its hard to get one of them,the gameplay is weird at first,but u get used to it and its actually not that bad,overall the game is actually good,even better than the new one EA FC26,really solid.",True,0,0,6783,1781561686,2026-06-15 22:14:46,0.34,positive,True,2026-06-15,2026-06-15,N/A (not negative)
+228032967,"not able to play coz of autohotkey
+",False,0,0,367,1781537545,2026-06-15 15:32:25,-0.2584,negative,True,2026-06-15,2026-06-15,Other / general complaint
+228030282,they hacked into my ea acount and ea cant do notting,False,0,0,3907,1781535115,2026-06-15 14:51:55,-0.4019,negative,True,2026-06-15,2026-06-15,Other / general complaint
+228015047,"good game fun to play
+",True,0,0,13984,1781517594,2026-06-15 09:59:54,0.8225,positive,True,2026-06-15,2026-06-15,N/A (not negative)
+227943921,"I’m honestly not happy with EA Sports FC 25.
+
+This game is basically surviving on licenses and nothing else. Career Mode is decent at best. It’s playable, but there’s nothing there that really pulls you back in for the long run. Yes, there are loads of competitions and official content, but content alone doesn’t make a good football game.
+
+The gameplay is where it completely falls apart. The ball feels weightless, like you’re kicking a plastic ball around. Passing, shooting, movement, nothing feels natural or satisfying. The physics are poor and matches feel floaty instead of grounded.
+
+I should also be clear about one thing. I am an offline player, so I’m least bothered about FUT. Ultimate Team does absolutely nothing for me, and it doesn’t excuse how bad the core gameplay feels in offline modes.
+
+What really killed the experience for me:
+
+No Brazil national team
+No Neymar anywhere in the entire roster
+
+For a game that sells itself on authenticity, that’s a massive disappointment.
+
+Now EA Sports FC 26 is on sale for $1.58. Honestly, even if someone gave it to me for free, I still wouldn’t play it.
+
+At this point, I’m just hoping Konami eFootball eventually releases a proper paid version with strong, realistic gameplay. Until then, I’ll stick with their live service mess, because even that feels better than this.",False,0,0,1157,1781437690,2026-06-14 11:48:10,0.8699,positive,False,2026-06-14,2026-06-08,N/A (not negative)
+227920729,"it is gay and cool
+",True,0,0,1620,1781409759,2026-06-14 04:02:39,0.3182,positive,True,2026-06-14,2026-06-08,N/A (not negative)
+227840282,EA is a nightmare. I am never going to purchase any EA game.,False,0,0,541,1781323998,2026-06-13 04:13:18,0.0,neutral,False,2026-06-13,2026-06-08,N/A (not negative)
+227839655,"oh my sir alex
+",True,0,0,17648,1781323146,2026-06-13 03:59:06,0.0,neutral,False,2026-06-13,2026-06-08,N/A (not negative)
+227789629,"Extremely fun if you love football, as a gamer not so much",True,0,0,66988,1781272064,2026-06-12 13:47:44,0.8313,positive,True,2026-06-12,2026-06-08,N/A (not negative)
+227779301,the gameplay was very bad and diffence in this game are stupid,False,2,0,10823,1781260671,2026-06-12 10:37:51,-0.8016,negative,True,2026-06-12,2026-06-08,Gameplay quality
+227766401,Definitely better in terms of FC 23 and 24. The ball speed is normal not like laggy in older versions. I feel it is better and worth for money..,True,1,0,10932,1781241307,2026-06-12 05:15:07,0.8069,positive,True,2026-06-12,2026-06-08,N/A (not negative)
+227705165,Just install mods to restore all the stuff EA removed.,True,0,0,689,1781174577,2026-06-11 10:42:57,0.296,positive,True,2026-06-11,2026-06-08,N/A (not negative)
+227704110,extremely optimised,True,0,0,5587,1781173069,2026-06-11 10:17:49,0.4576,positive,True,2026-06-11,2026-06-08,N/A (not negative)
+227660732,"idk why i cant play this game on my laptop anymore,pls help.........",False,0,0,6190,1781117807,2026-06-10 18:56:47,0.068,positive,False,2026-06-10,2026-06-08,N/A (not negative)
+227631392,GOOD FOR THE FOOTBALL GAME FIRSTIME GAMEPLAY 🔥,True,0,0,3787,1781088555,2026-06-10 10:49:15,0.3034,positive,True,2026-06-10,2026-06-08,N/A (not negative)
+227563576,"always crashes for no reasons, my gameplay is smooth but after that it crashes in a middle of an ucl match, gameplay overall good tho",True,0,0,2502,1781011884,2026-06-09 13:31:24,0.5023,positive,True,2026-06-09,2026-06-08,N/A (not negative)
+227540006,"A fun football game with smooth gameplay, great visuals, and plenty of modes to enjoy. Matches feel exciting, and playing with friends makes it even better. A solid choice for football fans.",True,0,1,66044,1780982342,2026-06-09 05:19:02,0.969,positive,True,2026-06-09,2026-06-08,N/A (not negative)
+227507695,Hala Madrid!!!!!!!!!!!,True,0,0,9820,1780944150,2026-06-08 18:42:30,0.0,neutral,False,2026-06-08,2026-06-08,N/A (not negative)
+227491515,This game very good gameplay,True,0,0,18006,1780930120,2026-06-08 14:48:40,0.4927,positive,True,2026-06-08,2026-06-08,N/A (not negative)
+227453685,If your playing without mods respect.,True,0,0,23548,1780879550,2026-06-08 00:45:50,-0.1911,negative,False,2026-06-08,2026-06-08,Other / general complaint
+227420324,the game is great i know ea gets hate on fc like it is not as good as the fifas but my last played played fifa was fifa 19 so coming from that to fc 25 feels like a great leap and i am liking it and i cant belive how overpowered the power shot is it makes any shot in the box a goal and also it is just great fun in career mode i always love to start career mode and pour my time on the player i am building to become and also there is champions league and many more tournaments which are great they are honestly great fun i always love to try seeing how far i can go with different teams in the ucl. And kick off is as always quick fun i dont play the  ultimate team because like to play and try to beat hard ai's or beat my friends in kick off but still seeing how rest of the game is nice and polished it is great i sometimes see some graphical mistakes like light and shirt physics but other than that fine but the commentry dialogues don't change much from old fifa but the music catalogues so much more bigger now overall a great game. Currently i played 4 hours but do plan on playing much more but this is my initial review.,True,0,0,4920,1780850148,2026-06-07 16:35:48,0.9987,positive,True,2026-06-07,2026-06-01,N/A (not negative)
+227418258,Real footbal experience,True,0,0,9240,1780848560,2026-06-07 16:09:20,0.0,neutral,False,2026-06-07,2026-06-01,N/A (not negative)
+227413540,this game is waste,False,0,0,2590,1780844937,2026-06-07 15:08:57,-0.4215,negative,True,2026-06-07,2026-06-01,Other / general complaint
+227402458,so many bugs i wont be buying any future fc games,False,0,0,18651,1780835956,2026-06-07 12:39:16,0.0,neutral,False,2026-06-07,2026-06-01,N/A (not negative)
+227397863,Everything but career mode is not good,True,0,0,78346,1780831885,2026-06-07 11:31:25,-0.4782,negative,False,2026-06-07,2026-06-01,Other / general complaint
+227385343,"i like the graphics of the game and its fun to play
+",True,0,1,252,1780818576,2026-06-07 07:49:36,0.802,positive,True,2026-06-07,2026-06-01,N/A (not negative)
+227360906,I like career mode. I recommend it.,True,0,0,4796,1780788578,2026-06-06 23:29:38,0.6124,positive,True,2026-06-06,2026-06-01,N/A (not negative)
+227351705,"Very good game! Its very fun playing with friends.
+",True,0,0,8881,1780779707,2026-06-06 21:01:47,0.9053,positive,True,2026-06-06,2026-06-01,N/A (not negative)
+227303400,makada bulla randa,False,0,0,6378,1780738138,2026-06-06 09:28:58,0.0,neutral,False,2026-06-06,2026-06-01,N/A (not negative)
+227271974,"the game is very laggy playing online , you cannot get a good game play at all, i think i  may need to buy a ps5 to enough this game",False,0,0,11192,1780700339,2026-06-05 22:58:59,0.2668,positive,False,2026-06-05,2026-06-01,N/A (not negative)
+227255553,i watched blue lock,True,0,0,3441,1780685682,2026-06-05 18:54:42,0.0,neutral,False,2026-06-05,2026-06-01,N/A (not negative)
+227241405,Disgusting. This game should be free to play. UT is a scam. Career modes are non-immersive and offer nothing other than game play. Madden and College Football as far sports games. Have so much more value to the game. EA uses one of the biggest sports in the world for a cash grab and have for years. This game is good for playing with your friends when they come over and you want to play against each other. That is all.,False,3,0,7053,1780673721,2026-06-05 15:35:21,0.9092,positive,False,2026-06-05,2026-06-01,N/A (not negative)
+227210402,"This is one of the worst games in the history of games. Nothing is playable. Career mode is broken. Ultimate team is a cash grab. There's no joy in this. I'd rather doomscroll brainrot social media than play this game. 
+",False,1,0,30153,1780636427,2026-06-05 05:13:47,-0.8348,negative,True,2026-06-05,2026-06-01,Monetization / value perception
+227209621,Its alright BUT why do i keep buying this every year oh my godddd but hey at least the mods made it better,True,0,0,10727,1780635190,2026-06-05 04:53:10,0.6542,positive,True,2026-06-05,2026-06-01,N/A (not negative)
+227185138,"eeeehhhh good game yes
+",True,0,0,9827,1780604504,2026-06-04 20:21:44,0.6808,positive,True,2026-06-04,2026-06-01,N/A (not negative)
+227184305,bardia tapale too in bazi ede a karde,True,1,0,22284,1780603765,2026-06-04 20:09:25,0.0,neutral,False,2026-06-04,2026-06-01,N/A (not negative)
+227169851,"best for Football Players
+",True,0,0,6960,1780591781,2026-06-04 16:49:41,0.6369,positive,True,2026-06-04,2026-06-01,N/A (not negative)
+227169638,"noob game even the dog dont
+",False,0,0,2385,1780591584,2026-06-04 16:46:24,-0.0516,negative,True,2026-06-04,2026-06-01,Other / general complaint
+227149592,"Full of bugs, technical error, sometimes unplayable",False,1,0,6888,1780571799,2026-06-04 11:16:39,-0.4019,negative,True,2026-06-04,2026-06-01,Bugs
+227128116,this game is horrible,False,0,0,21064,1780537994,2026-06-04 01:53:14,-0.5423,negative,True,2026-06-04,2026-06-01,Other / general complaint
+227095054,i buy this for player career mode and yups ai team is stupid,False,0,0,22487,1780502326,2026-06-03 15:58:46,-0.5267,negative,True,2026-06-03,2026-06-01,Other / general complaint
+227055887,you can play on pc too thats cool,True,0,0,2173,1780449720,2026-06-03 01:22:00,0.5719,positive,True,2026-06-03,2026-06-01,N/A (not negative)
+227038095,Great game worth the price,True,0,0,4169,1780429593,2026-06-02 19:46:33,0.7184,positive,True,2026-06-02,2026-06-01,N/A (not negative)
+226961477,havent played long enough for a good review,True,0,0,43226,1780339585,2026-06-01 18:46:25,0.2177,positive,True,2026-06-01,2026-06-01,N/A (not negative)
+226934437,"CANT FU*K PLAYING THIS GAME, WASTE MY MONEY, always error 0xc000009a",False,5,2,11,1780311724,2026-06-01 11:02:04,-0.8109,negative,True,2026-06-01,2026-06-01,Monetization / value perception
+226916578,"amazing ut no sweats at all perfect for kids
+",True,0,0,3169,1780283258,2026-06-01 03:07:38,0.743,positive,True,2026-06-01,2026-06-01,N/A (not negative)
+226908475,This game is really fun and so realistic,True,0,0,1635,1780272546,2026-06-01 00:09:06,0.5563,positive,True,2026-06-01,2026-06-01,N/A (not negative)
+226908264,"Good game, recommend to buy this game",True,0,0,2345,1780272281,2026-06-01 00:04:41,0.6597,positive,True,2026-06-01,2026-06-01,N/A (not negative)
+226907347,Awesome game to play!,True,0,0,2181,1780271133,2026-05-31 23:45:33,0.7777,positive,True,2026-05-31,2026-05-25,N/A (not negative)
+226851056,"i crash all the time
+",False,0,0,1418,1780221088,2026-05-31 09:51:28,-0.4019,negative,True,2026-05-31,2026-05-25,Performance / optimization
+226833405,jude belling ham is cute,True,0,0,5293,1780199547,2026-05-31 03:52:27,0.4588,positive,True,2026-05-31,2026-05-25,N/A (not negative)
+226828117,"The Best soccer game ever, playind with friends is the best way to enjoy it!",True,1,1,7009,1780193224,2026-05-31 02:07:04,0.9432,positive,True,2026-05-31,2026-05-25,N/A (not negative)
+226786995,"trash ass game 
+",True,0,0,12372,1780154450,2026-05-30 15:20:50,-0.5423,negative,False,2026-05-30,2026-05-25,Other / general complaint
+226771996,"FC 25 improves on previous entries with smoother gameplay, better player movement, and plenty of content to enjoy. Matches feel fun and competitive, but issues like inconsistent AI and the continued focus on microtransactions still hold it back. Not a huge leap forward, but it's a solid football game that keeps me coming back for more.",True,14,6,3128,1780141600,2026-05-30 11:46:40,0.8465,positive,True,2026-05-30,2026-05-25,N/A (not negative)
+226770830,The best game EA Footbal till right now,True,0,0,98106,1780140613,2026-05-30 11:30:13,0.6369,positive,True,2026-05-30,2026-05-25,N/A (not negative)
+226758174,The best game I found in a very cheap price it is better among all the games also a heaven for all football lovers u must try this in ur life once,True,0,1,1459,1780126257,2026-05-30 07:30:57,0.93,positive,True,2026-05-30,2026-05-25,N/A (not negative)
+226751052,Better than FC26,True,0,0,1701,1780116567,2026-05-30 04:49:27,0.4404,positive,True,2026-05-30,2026-05-25,N/A (not negative)
+226747747,Never buy EA games on steam.,False,0,0,244,1780112178,2026-05-30 03:36:18,0.0,neutral,False,2026-05-30,2026-05-25,N/A (not negative)
+226739925,the game is wonderfull,True,0,0,680,1780102098,2026-05-30 00:48:18,0.0,neutral,False,2026-05-30,2026-05-25,N/A (not negative)
+226705240,EA do not care about offline modes at all.,False,1,0,5167,1780068656,2026-05-29 15:30:56,-0.3089,negative,True,2026-05-29,2026-05-25,Other / general complaint
+226698633,"game play kacaw EA sama STEAM gak sinkron. Game Play tempek
+",False,0,0,2749,1780062966,2026-05-29 13:56:06,0.5859,positive,False,2026-05-29,2026-05-25,N/A (not negative)
+226694363,"its a very good game, sometimes it can be clunky, but its relly good otherwisy
+",True,0,1,20719,1780058925,2026-05-29 12:48:45,0.7137,positive,True,2026-05-29,2026-05-25,N/A (not negative)
+226685543,20-0 against Arsenal 100/10,True,0,0,458,1780048486,2026-05-29 09:54:46,0.0,neutral,False,2026-05-29,2026-05-25,N/A (not negative)
+226674660,So many issues in career mode. constantly pausing and not moving on from half time and at the end of the game.,False,1,0,18837,1780031746,2026-05-29 05:15:46,0.0,neutral,False,2026-05-29,2026-05-25,N/A (not negative)
+226589812,really fun soccer game,True,0,0,2138,1779928743,2026-05-28 00:39:03,0.5563,positive,True,2026-05-28,2026-05-25,N/A (not negative)
+226538671,its very good game.I like it,True,0,0,15613,1779875307,2026-05-27 09:48:27,0.7146,positive,True,2026-05-27,2026-05-25,N/A (not negative)
+226518379,"Bayu likes this, but he always lose",True,0,0,11664,1779845118,2026-05-27 01:25:18,-0.3919,negative,False,2026-05-27,2026-05-25,Other / general complaint
+226457797,"Stupid game..always Stop working while playing...bad gameeee
+Alwayyy errorr....EA DO SOMETHING...",False,16,6,17521,1779794909,2026-05-26 11:28:29,-0.6808,negative,True,2026-05-26,2026-05-25,Bugs
+226436586,EA launcher is/has been trash.,False,0,0,3116,1779763317,2026-05-26 02:41:57,0.0,neutral,False,2026-05-26,2026-05-25,N/A (not negative)
+226429699,pay to win you cannot win without paying,False,0,0,3566,1779754479,2026-05-26 00:14:39,0.0844,positive,False,2026-05-26,2026-05-25,N/A (not negative)
+226414145,EA's account recovery system is very disappointing. i lost access to my account and coludn't recover it despite multiple attempts. Poor customer support and weak account security have ruined my experience. I will no longer support EA product.,False,0,0,8286,1779738837,2026-05-25 19:53:57,-0.8343,negative,True,2026-05-25,2026-05-25,Account / access issues
+226394060,"its a good football game everyone should try it and ik some or most people hate it nut still its playable
+",True,1,2,1142,1779722652,2026-05-25 15:24:12,-0.2682,negative,False,2026-05-25,2026-05-25,Other / general complaint
+226391140,This game can literally turn your bad day into worse,True,0,0,9487,1779720102,2026-05-25 14:41:42,-0.765,negative,False,2026-05-25,2026-05-25,Other / general complaint
+226363346,"its amazing and i have played fc 26 but this is way better
+",True,0,0,425,1779684127,2026-05-25 04:42:07,0.7876,positive,True,2026-05-25,2026-05-25,N/A (not negative)
+226340829,"Year after year, I hold onto the hope that the old FIFA will return",False,0,0,391,1779657342,2026-05-24 21:15:42,0.4404,positive,False,2026-05-24,2026-05-18,N/A (not negative)
+226339760,feels repetitive its same as fifa15 a 10 year old game lmfao,False,0,0,815,1779656393,2026-05-24 20:59:53,0.3612,positive,False,2026-05-24,2026-05-18,N/A (not negative)
+226334500,a good fifa game to play aftw,True,0,0,1121,1779651779,2026-05-24 19:42:59,0.6486,positive,True,2026-05-24,2026-05-18,N/A (not negative)
+226322512,"it is brillandt
+",True,0,0,61361,1779642231,2026-05-24 17:03:51,0.0,neutral,False,2026-05-24,2026-05-18,N/A (not negative)
+226290360,It is the best fifa ever *maybe because i only played fc 25* But i feel like the career mode can be worked on. Also i hate how you cant give playstyles to a player and the fact that RONALDO IS ONLY 85 RATED WHYYYYYYYYYYYYYYYYY.,True,0,0,13846,1779611939,2026-05-24 08:38:59,0.128,positive,True,2026-05-24,2026-05-18,N/A (not negative)
+226282382,kebanyakan crash abis update,False,0,0,14238,1779601688,2026-05-24 05:48:08,-0.4019,negative,True,2026-05-24,2026-05-18,Performance / optimization
+226279554,It's alright if you just wanna play it a little bit from time to time,True,0,0,57706,1779598034,2026-05-24 04:47:14,0.5267,positive,True,2026-05-24,2026-05-18,N/A (not negative)
+226271245,me oxford united legend of course just kidding,True,0,0,2668,1779587877,2026-05-24 01:57:57,0.4939,positive,True,2026-05-24,2026-05-18,N/A (not negative)
+226249861,"Pique, bro, it's not just a game, or a good game, it's THE GAME.",True,0,2,33806,1779565479,2026-05-23 19:44:39,0.2023,positive,True,2026-05-23,2026-05-18,N/A (not negative)
+226218053,"i like this game
+",True,0,0,9436,1779538621,2026-05-23 12:17:01,0.3612,positive,True,2026-05-23,2026-05-18,N/A (not negative)
+226156052,"i hate this game
+",True,0,0,51580,1779470721,2026-05-22 17:25:21,-0.5719,negative,False,2026-05-22,2026-05-18,Other / general complaint
+226128571,"good game>
+
+nice play this game
+i like it 
+bye",True,0,0,4667,1779443167,2026-05-22 09:46:07,0.8625,positive,True,2026-05-22,2026-05-18,N/A (not negative)
+226102327,shoot ball and score = happy,True,0,0,1460,1779405100,2026-05-21 23:11:40,0.3182,positive,True,2026-05-21,2026-05-18,N/A (not negative)
+226066081,ultimate team is unrealistic,False,0,0,23205,1779370686,2026-05-21 13:38:06,0.0,neutral,False,2026-05-21,2026-05-18,N/A (not negative)
+226028798,trivela or i retire,True,0,0,15295,1779318491,2026-05-20 23:08:11,0.0,neutral,False,2026-05-20,2026-05-18,N/A (not negative)
+225997059,love the physics,True,0,0,1709,1779288716,2026-05-20 14:51:56,0.6369,positive,True,2026-05-20,2026-05-18,N/A (not negative)
+225940555,manager mode is fun... that is all this game has,True,0,0,4662,1779217552,2026-05-19 19:05:52,0.5106,positive,True,2026-05-19,2026-05-18,N/A (not negative)
+225937712,"same old slop every year, partly because people like me buy it, and mostly because they only cater to online multiplayer chuds that still play this game. I have always hoped that offline modes would be improved but now i just hope they haven't become worse (they have.).
+
+encountered multiple game breaking bugs, and other bugs that shouldn't exist when it's a company the size of EA - but here we are. if you're someone who only wants to buy it for the offline modes, don't expect too much. it is only fun because it somewhat replicates the feeling of the older fifa games occasionally, at least for me, so i spupose that's one of the only positives. none of the gameplay is ""bad"" per se, but it's just lazy and basically the same thing repeated over 4 iterations of the game. EA had gold on their hands and they somehow turned it into a horrifying and lazy mess, and i will always despise them for it.
+
+regardless - my goofy ass will still play it because i love and hate it. don't ever buy on full price, and to be honest, don't bother at all.",False,1,0,11433,1779214935,2026-05-19 18:22:15,0.4952,positive,False,2026-05-19,2026-05-18,N/A (not negative)
+225920452,"Suddenly my steam account linked to unknown hotmail that I don't have and I CANT EVEN UNLINK. Good Game EA, now I can't even play a game I BUY",False,1,1,489,1779199648,2026-05-19 14:07:28,-0.5334,negative,True,2026-05-19,2026-05-18,Account / access issues
+225912125,this game have so many bugs like a cloth physics,False,0,0,2448,1779190928,2026-05-19 11:42:08,0.4144,positive,False,2026-05-19,2026-05-18,N/A (not negative)
+225866213,I love it i love also how you can play as a gk in my club its the best,True,0,0,5539,1779132825,2026-05-18 19:33:45,0.9432,positive,True,2026-05-18,2026-05-18,N/A (not negative)
+225788581,i was taking a penalty and then ishowspeed went ahead and invaded the pitch and strangled the goalkeeper giving me the chance to score winning me the world cup,True,0,0,6583,1779045442,2026-05-17 19:17:22,0.0772,positive,True,2026-05-17,2026-05-11,N/A (not negative)
+225782971,"Ea has absolutely no idea how to make games on pc to the point they should just stop bothering, optimization is going nowhere even fc 26 has the same problems I tried it and refunded instantly. just a waste of time and money",False,1,0,1422,1779041250,2026-05-17 18:07:30,-0.8479,negative,True,2026-05-17,2026-05-11,Monetization / value perception
+225749527,Relaxing to play with friends if you have some,True,0,0,3050,1779015769,2026-05-17 11:02:49,0.8271,positive,True,2026-05-17,2026-05-11,N/A (not negative)
+225742682,The ♥♥♥♥♥♥♥♥ football game ever made by EA.,False,0,0,16805,1779009084,2026-05-17 09:11:24,0.9887,positive,False,2026-05-17,2026-05-11,N/A (not negative)
+225729500,just love career mode and smooth on med settings with this potato pc hehe,True,0,0,23243,1778994380,2026-05-17 05:06:20,0.6369,positive,True,2026-05-17,2026-05-11,N/A (not negative)
+225689125,just stupid game with goofy movement and doesn't have any good update.,False,1,0,16592,1778956593,2026-05-16 18:36:33,-0.7009,negative,True,2026-05-16,2026-05-11,Gameplay quality
+225659588,Smoother than fc26,True,0,0,60841,1778935475,2026-05-16 12:44:35,0.0,neutral,False,2026-05-16,2026-05-11,N/A (not negative)
+225636557,good to waist your ti,True,0,0,15336,1778912425,2026-05-16 06:20:25,0.4404,positive,True,2026-05-16,2026-05-11,N/A (not negative)
+225624083,it is a fun game,True,0,0,2567,1778898661,2026-05-16 02:31:01,0.5106,positive,True,2026-05-16,2026-05-11,N/A (not negative)
+225613340,"♥♥♥♥♥♥ game but good graphics
+",False,0,0,72879,1778887316,2026-05-15 23:21:56,0.9549,positive,False,2026-05-15,2026-05-11,N/A (not negative)
+225609346,"[this is so coollll]
+",True,0,0,1773,1778883609,2026-05-15 22:20:09,0.0,neutral,False,2026-05-15,2026-05-11,N/A (not negative)
+225608872,"Tiltei mas gostei do jogo, so me arrependo de ter pago full price",False,0,0,29481,1778883190,2026-05-15 22:13:10,0.0,neutral,False,2026-05-15,2026-05-11,N/A (not negative)
+225586565,♥♥♥♥ servers and the obvious DDA in the online games force u into losing streaks just by making ur players ♥♥♥♥ and forcing u to play more to level up,False,0,0,8140,1778866716,2026-05-15 17:38:36,0.9886,positive,False,2026-05-15,2026-05-11,N/A (not negative)
+225558932,"same game as last year, with *some* improvements. i'd like the ability to turn off the anticheat because i only play offline, and only get this game on a big discount. 6.7/10",True,0,1,1670,1778846448,2026-05-15 12:00:48,0.7906,positive,True,2026-05-15,2026-05-11,N/A (not negative)
+225533043,"just a basic ass football game,",True,0,0,12716,1778818873,2026-05-15 04:21:13,-0.5423,negative,False,2026-05-15,2026-05-11,Other / general complaint
+225525769,Waste of time and money. You cannot do ultimate team after they shut down the servers and updates....best part of the game that they now give you a time limit to create.,False,1,0,216,1778810208,2026-05-15 01:56:48,-0.1779,negative,True,2026-05-15,2026-05-11,Monetization / value perception
+225504300,CRASH GAME EVER I PLAY,False,0,0,2961,1778790731,2026-05-14 20:32:11,-0.0772,negative,True,2026-05-14,2026-05-11,Performance / optimization
+225470835,this game is so bad,False,0,0,7267,1778765388,2026-05-14 13:29:48,-0.6696,negative,True,2026-05-14,2026-05-11,Other / general complaint
+225454066,THIS GAME IS 10/10 FOR ME.,True,0,0,10566,1778741360,2026-05-14 06:49:20,0.0,neutral,False,2026-05-14,2026-05-11,N/A (not negative)
+225446824,Kinda funny physics,True,0,0,3997,1778728397,2026-05-14 03:13:17,0.3832,positive,True,2026-05-14,2026-05-11,N/A (not negative)
+225423536,"very najs gejm
+",True,0,0,1393,1778698994,2026-05-13 19:03:14,0.0,neutral,False,2026-05-13,2026-05-11,N/A (not negative)
+225388591,"best game ive ever play legit and yes bro im a real person
+not a ♥♥♥♥♥ ass bot
+",True,0,0,2437,1778654315,2026-05-13 06:38:35,0.9649,positive,True,2026-05-13,2026-05-11,N/A (not negative)
+225350764,"the game does not launch, dont buy, fk EA",False,1,0,2353,1778604548,2026-05-12 16:49:08,0.0,neutral,False,2026-05-12,2026-05-11,N/A (not negative)
+225348192,MAIN CUMA BUAT NGE BANTAI JO GENTO MAGUWO,True,0,0,20059,1778601953,2026-05-12 16:05:53,0.0,neutral,False,2026-05-12,2026-05-11,N/A (not negative)
+225347084,"Great, just for player career mode the ballondor is always given to vini mbappe or haland",True,1,0,5815,1778600864,2026-05-12 15:47:44,0.6249,positive,True,2026-05-12,2026-05-11,N/A (not negative)
+225334082,8.5/10. Sebenernya bisa 9/10 asal gambar Bellingham diganti Lord Maharaja Harry Maguaire,True,1,0,2101,1778587076,2026-05-12 11:57:56,0.0,neutral,False,2026-05-12,2026-05-11,N/A (not negative)
+225330978,Absolutly GREAT GAME,True,0,0,55855,1778582642,2026-05-12 10:44:02,0.7034,positive,True,2026-05-12,2026-05-11,N/A (not negative)
+225303483,"the game is infinitely better with controller no doubt about it also the quality is insane if you put everything on ultra (requires a good PC)
+",True,0,2,2953,1778537078,2026-05-11 22:04:38,0.6381,positive,True,2026-05-11,2026-05-11,N/A (not negative)
+225286176,Game crashes even with a 5090 TI 32GB of RAM AND ITS SO ♥♥♥♥♥♥♥ RIGGED,False,0,0,10542,1778519359,2026-05-11 17:09:19,0.9863,positive,False,2026-05-11,2026-05-11,N/A (not negative)
+225209419,This game you wouldnt wanna miss the greatest shots,True,0,0,979,1778429011,2026-05-10 16:03:31,0.6852,positive,True,2026-05-10,2026-05-04,N/A (not negative)
+225208014,really good if you love football,True,0,0,15414,1778427981,2026-05-10 15:46:21,0.8122,positive,True,2026-05-10,2026-05-04,N/A (not negative)
+225189296,"It is a great game, just buy it whever on sale",True,0,0,4465,1778411680,2026-05-10 11:14:40,0.6249,positive,True,2026-05-10,2026-05-04,N/A (not negative)
+225174737,"nice game, cheater.",True,1,0,2532,1778394629,2026-05-10 06:30:29,-0.1779,negative,False,2026-05-10,2026-05-04,Other / general complaint
+225171903,not very fun or good,False,1,1,4543,1778390837,2026-05-10 05:27:17,0.0631,positive,False,2026-05-10,2026-05-04,N/A (not negative)
+225130767,this game is so ass and dont even think of touching clubs,False,0,0,2033,1778348252,2026-05-09 17:37:32,-0.6696,negative,True,2026-05-09,2026-05-04,Other / general complaint
+225122924,Best football game for playing couch co-op!!,True,0,0,2541,1778342017,2026-05-09 15:53:37,0.7639,positive,True,2026-05-09,2026-05-04,N/A (not negative)
+225122290,Every 2 games I play in manager career mode the screen turns black and i lose all progress in the game. This game is super dumb just like every fifa game that has come out. Dont get.,False,0,0,19208,1778341514,2026-05-09 15:45:14,0.6808,positive,False,2026-05-09,2026-05-04,N/A (not negative)
+225069897,more like a ♥♥♥♥♥♥♥ not a ferrari,False,0,0,16732,1778281010,2026-05-08 22:56:50,0.9877,positive,False,2026-05-08,2026-05-04,N/A (not negative)
+224986910,Nervebis momshleli tamashi,True,1,0,2771,1778184575,2026-05-07 20:09:35,0.0,neutral,False,2026-05-07,2026-05-04,N/A (not negative)
+224938482,"Very smooth gameplay
+",True,0,0,3991,1778126718,2026-05-07 04:05:18,0.0,neutral,False,2026-05-07,2026-05-04,N/A (not negative)
+224935890,♥♥♥♥ game but still alright,True,0,0,70953,1778122735,2026-05-07 02:58:55,0.8979,positive,True,2026-05-07,2026-05-04,N/A (not negative)
+224932712,"If you like playing with balls, I recommend you play this game.",True,0,0,7972,1778117999,2026-05-07 01:39:59,0.802,positive,True,2026-05-07,2026-05-04,N/A (not negative)
+224903586,get fc 26 or wait for 27,True,0,0,1394,1778084407,2026-05-06 16:20:07,0.0,neutral,False,2026-05-06,2026-05-04,N/A (not negative)
+224897674,Get ready to slow down chasing wingers xD,True,0,1,6906,1778078792,2026-05-06 14:46:32,0.743,positive,True,2026-05-06,2026-05-04,N/A (not negative)
+224878530,i like football games basically,True,0,0,29307,1778051518,2026-05-06 07:11:58,0.3612,positive,True,2026-05-06,2026-05-04,N/A (not negative)
+224825943,the most scripted game,False,0,0,6943,1777987915,2026-05-05 13:31:55,0.0,neutral,False,2026-05-05,2026-05-04,N/A (not negative)
+224817243,best game to chill with frds,True,0,0,1832,1777976457,2026-05-05 10:20:57,0.6369,positive,True,2026-05-05,2026-05-04,N/A (not negative)
+224770617,"it is crashing when i want to play the most
+",False,0,0,27214,1777914314,2026-05-04 17:05:14,0.4019,positive,False,2026-05-04,2026-05-04,N/A (not negative)
+224759710,great game but i found some bug when i play career manager and ucl,True,0,0,29363,1777904458,2026-05-04 14:20:58,0.6858,positive,True,2026-05-04,2026-05-04,N/A (not negative)
+224738949,"If I could, I would buy EA Sports and turn it into a condom company.",False,0,4,5365,1777877339,2026-05-04 06:48:59,0.0,neutral,False,2026-05-04,2026-05-04,N/A (not negative)
+224728121,"Good Game, Recommend",True,0,0,504,1777860484,2026-05-04 02:08:04,0.6597,positive,True,2026-05-04,2026-05-04,N/A (not negative)
+224698230,"CRAZY .....
+GAME
+",True,0,0,5191,1777830683,2026-05-03 17:51:23,-0.4824,negative,False,2026-05-03,2026-04-27,Other / general complaint
+224695456,randi chod chutiya madharchod game bhenchod iski mAa ♥♥♥♥♥ ssala,False,0,0,4449,1777828557,2026-05-03 17:15:57,0.9719,positive,False,2026-05-03,2026-04-27,N/A (not negative)
+224687239,I mean if u like casual football this fun great an amazing game,True,0,0,1509,1777822538,2026-05-03 15:35:38,0.9382,positive,True,2026-05-03,2026-04-27,N/A (not negative)
+224679139,bro this is the same as the last 10 games they made,False,0,0,2924,1777816264,2026-05-03 13:51:04,0.0,neutral,False,2026-05-03,2026-04-27,N/A (not negative)
+224676835,♥♥♥♥♥♥♥ game with insane lag and bugs,False,0,0,4192,1777814313,2026-05-03 13:18:33,0.9805,positive,False,2026-05-03,2026-04-27,N/A (not negative)
+224654420,best multiplayer game and best for football enthusiasts,True,0,1,5994,1777789852,2026-05-03 06:30:52,0.8957,positive,True,2026-05-03,2026-04-27,N/A (not negative)
+224638642,"same stuff every year
+",False,0,0,43515,1777769547,2026-05-03 00:52:27,0.0,neutral,False,2026-05-03,2026-04-27,N/A (not negative)
+224622343,"fix broken game full of bugs -no
+launch a new version annually for team updates - yes",False,0,0,33435,1777752927,2026-05-02 20:15:27,-0.1027,negative,True,2026-05-02,2026-04-27,Bugs
+224608287,do not buy this ♥♥♥♥ game it has way to many bugs,False,0,0,1895,1777741654,2026-05-02 17:07:34,0.9618,positive,False,2026-05-02,2026-04-27,N/A (not negative)
+224574550,i like this game,True,0,0,36684,1777709389,2026-05-02 08:09:49,0.3612,positive,True,2026-05-02,2026-04-27,N/A (not negative)
+224561092,"A** gameplay, maker design this game for FUT pig.",False,0,0,6686,1777691976,2026-05-02 03:19:36,0.0,neutral,False,2026-05-02,2026-04-27,N/A (not negative)
+224545181,tuff 67 mangos mbappe is a dicatator (i prob spelt that wrong),True,0,0,33944,1777673643,2026-05-01 22:14:03,-0.4767,negative,False,2026-05-01,2026-04-27,Other / general complaint
+224527446,I LOVE THIS GAME,True,0,0,5847,1777658220,2026-05-01 17:57:00,0.6369,positive,True,2026-05-01,2026-04-27,N/A (not negative)
+224522163, rqwiozlzmedf nn,True,0,0,9690,1777653919,2026-05-01 16:45:19,0.0,neutral,False,2026-05-01,2026-04-27,N/A (not negative)
+224509357,"excellent game for football fans and good two player game to play with friends
+",True,0,0,419,1777643338,2026-05-01 13:48:58,0.9022,positive,True,2026-05-01,2026-04-27,N/A (not negative)
+224477674,nice game GOAT :fire: :fire:,True,0,0,7962,1777605801,2026-05-01 03:23:21,-0.25,negative,False,2026-05-01,2026-04-27,Other / general complaint
+224405992,why is real madrid and yamal so goated AND VAN DIJK SO FKING TRASH,True,0,0,3573,1777526797,2026-04-30 05:26:37,0.0,neutral,False,2026-04-30,2026-04-27,N/A (not negative)
+224364334,Just for time pass and occasionally it's ok but I would like to get more story focused things on this game,True,0,0,1374,1777477614,2026-04-29 15:46:54,0.819,positive,True,2026-04-29,2026-04-27,N/A (not negative)
+224298927,"Fifa is like the Value of US Dollar ($), over the years there has been a gradual decline in value for what you have. 
+
+Though the game has some nice features like the shot replay, and the game replay system, Overall the game is lacking. 
+For Starters, there are many visual and game breaking bugs that make the game unplayable on occasion. There are also many times where the game will crash when trying to join a match.
+
+For what i mainly play which is Ultimate Team, this game seems like even more of a cash grab than the previous games, pairing the high prices with the inability to get packs after a certain point (when fc26 launched) it was not possible for me to get to the goal of a 99 OVR team. compared to the 2 previous titles where i was able to easily, its annoying to see. 
+
+Overall, This game is a shell of its former self and the community may not want to admit that. 
+
+hala madrid",False,0,0,10226,1777397387,2026-04-28 17:29:47,0.915,positive,False,2026-04-28,2026-04-27,N/A (not negative)
+224224138,"pls career mode tu bhal kora potential ase
+",True,0,0,25979,1777307128,2026-04-27 16:25:28,0.0772,positive,True,2026-04-27,2026-04-27,N/A (not negative)
+224218351,"wtfff, scriptt gameeee",False,1,0,21655,1777301558,2026-04-27 14:52:38,0.0,neutral,False,2026-04-27,2026-04-27,N/A (not negative)
+224205263,"i loved the gameplay
+",True,0,0,582,1777284571,2026-04-27 10:09:31,0.5994,positive,True,2026-04-27,2026-04-27,N/A (not negative)
+224203199,Trash game absolute ♥♥♥♥♥♥♥♥. Pisses me off to the core dont buy!,False,0,0,3063,1777280940,2026-04-27 09:09:00,0.9877,positive,False,2026-04-27,2026-04-27,N/A (not negative)
+224175889,"Don't do it. Dont buy another Fifa/FC game until they finally address the scripting and inconsistencies in the engine. Buying the next game year after year only gives less incentive for EA to make a functional game. Heck, the game doesn't even load half the time. Poor optimization, many bugs, just don't.",False,16,4,21758,1777239311,2026-04-26 21:35:11,0.1796,positive,False,2026-04-26,2026-04-20,N/A (not negative)
+224121498,"good , immersive",True,0,0,1414,1777189569,2026-04-26 07:46:09,0.4404,positive,True,2026-04-26,2026-04-20,N/A (not negative)
+224117158,"E mai rău decât cs-ul, jocul asta",False,0,0,1142,1777183884,2026-04-26 06:11:24,0.0,neutral,False,2026-04-26,2026-04-20,N/A (not negative)
+224112957,it is goated but where is la liga mx,True,0,0,746,1777178461,2026-04-26 04:41:01,0.0,neutral,False,2026-04-26,2026-04-20,N/A (not negative)
+224097871,"I have never been so dissapointed. This is the worst game I have ever played. This actually ruined my life. If i had a choice to save all of my bloodline from being eaten by barbarians in the 700's or never play this game again, I would have no family. This is some ♥♥♥♥ trey would play. Kill me",False,0,0,1558,1777159443,2026-04-25 23:24:03,0.8646,positive,False,2026-04-25,2026-04-20,N/A (not negative)
+224044516,The game isn't bad at all. Wanted to play with a friend but he has a potato laptop and i'm stuck with this game now.,True,2,1,1798,1777111073,2026-04-25 09:57:53,0.3016,positive,True,2026-04-25,2026-04-20,N/A (not negative)
+224036287,"I'm just a casual play  and I like the game.
+But it isn't liek there is no problem. There are problem which I ignore",True,0,0,296,1777100791,2026-04-25 07:06:31,-0.2647,negative,False,2026-04-25,2026-04-20,Other / general complaint
+224017329,"Greed. That's what this game looks like year after year. Same bugs, same problems, same disappointment. Always bought it discounted and I don't even bother anymore. Lazy greedy company.",False,9,1,15408,1777075439,2026-04-25 00:03:59,-0.83,negative,True,2026-04-25,2026-04-20,Monetization / value perception
+223996632,"Unadulterated slop, for a AAA title this is pure garbage and constantly crashes, no real good changes since idk... fifa 22, It doesn't shock me honestly, EA really needs to get their fat finger out of their smelly ♥♥♥♥♥♥♥♥ and make a better game, tbh they should just make one game instead of feeding us purely rushed slop every year.",False,0,0,981,1777053946,2026-04-24 18:05:46,0.9874,positive,False,2026-04-24,2026-04-20,N/A (not negative)
+223963289,In the beginning it was a good game i thought it was gonna get better but no. This is the worst FC game imo and this is the FC game i have least hours on because it's so bad FC 24 is the best FC.,False,0,0,2432,1777017646,2026-04-24 08:00:46,-0.6354,negative,True,2026-04-24,2026-04-20,Other / general complaint
+223873094,"players are reped in this game and the refree joins them do not buy this and waste ur money i wish the developer has a ♥♥♥♥♥♥♥ painful colonscopy 
+rating -10/100
+if u grind this game get a life",False,16,3,7992,1776895383,2026-04-22 22:03:03,0.9825,positive,False,2026-04-22,2026-04-20,N/A (not negative)
+223845225,very good experience,True,0,0,5883,1776866862,2026-04-22 14:07:42,0.4927,positive,True,2026-04-22,2026-04-20,N/A (not negative)
+223832066,"need to fix server lags
+",True,0,0,14040,1776849251,2026-04-22 09:14:11,-0.3612,negative,False,2026-04-22,2026-04-20,Performance / optimization
+223827895,"When EA Sports chased their golden goose around the yard to rip off the ""FIFA"" label and replace it with the melodious ""EA FC"" despite the discontented cackling, many people expected CHANGE. Written like this, in all capital letters. But nothing like that came. I suspected that despite the rebranding, we would only be waiting for another annual barely noticeable evolution.
+
+The career mode is much better than last year's. And it didn't even want to be that bad... For example, you can now turn on the ""Simulation"" mode, which will play a little with the speed and agility of the players, the accuracy of their touches and shooting, the frequency of injuries and so on. The result is a match experience that is incomparably more realistic than multiplayer speed skating. For those of you who have ever played with sliders, this will not be anything extra new, but the fact that you can now easily adjust your gaming experience by changing one box in the settings is much more convenient.
+
+The new mode is called Rush and, in addition to career, you will also encounter it in the regular kick-off and, of course, in Ultimate Team, where it provides new options for completing tasks, earning money and opening more and more packs until you are crazy in the mostly vain hope that this time Haaland will finally fall.
+
+Cards rule again.
+Most players (including me) will inevitably want to play Ultimate Team.
+Ultimate Team can safely deliver intense, lightning-fast entertainment that basically still has something to do with the sport you watch on TV. There is a reason why this series is still so incredibly popular, so a large part of people will probably leave the cards satisfied.
+Ultimate Team also scores a few points in the area of ​​user comfort. For example, player contracts have disappeared, so no one will forbid you to play with your favorite card until you open a pack with a contract. Those points are then traditionally lost in the fact that it is a hungry monster that devours time and money, which hooks you with endless tasks, challenges and mostly insignificant rewards, unless you happen to drop a usable footballer from the pack in this football casino.
+
+Lots of minor improvements, a revitalized career of the coach, unprecedented tactical options, a solid new game mode. EA Sports FC 25 has its reserves on the pitch as usual, but otherwise the next edition is beyond expectations. [b] 90% [/b]",True,2,0,53037,1776841616,2026-04-22 07:06:56,0.9787,positive,True,2026-04-22,2026-04-20,N/A (not negative)
+223825137,CRISTIANO RONALDO SIUUUUUUUUUUUUUUUUUU,True,0,0,3664,1776836474,2026-04-22 05:41:14,0.0,neutral,False,2026-04-22,2026-04-20,N/A (not negative)
+223822886,"fc 26 is lowk the same, buy this instead!",True,0,0,890,1776832428,2026-04-22 04:33:48,0.0,neutral,False,2026-04-22,2026-04-20,N/A (not negative)
+223706191,real madrid 15 UCL,True,0,0,6159,1776695437,2026-04-20 14:30:37,0.0,neutral,False,2026-04-20,2026-04-20,N/A (not negative)
+223702344,"A good game.. can enjoy anywhere, online or offline",True,0,0,429,1776691956,2026-04-20 13:32:36,0.6808,positive,True,2026-04-20,2026-04-20,N/A (not negative)
+223690262,"The worst fifa I've ever played. Constant crashes and game freezes, gameplay isn't fun. I don't care for UT so this is solely based on career mode which I thought would be fine, but it isn't. Plenty of weird bugs, players not happy with managed game time and rest, worst defending ai I've ever seen. No one tracks back on counters leaving you with a constant 3v4, crosses do not work/are not efficient, can only score corners with playstyle+ etc. Overall just a ♥♥♥♥ game 3/10.",False,1,0,12143,1776675885,2026-04-20 09:04:45,0.9306,positive,False,2026-04-20,2026-04-20,N/A (not negative)
+223605432,"Even iPhone 16 got a bigger upgrade than the FC 25 but here are some things you should know before buying:
+
+1, The game itself is not bad, better control, and no more feeling like you're skiing on grass.
+2, Thousands of tiny, funny bugs, but it won't ruin your day.... mostly.
+3, Surprisingly the Rush mode is pretty funny.
+4, many new ideas for manager mode but the disgusting simplified UI is so bad to use (my opinion).
+5, Prematch animation is back.
+
+Unless you play UT mode, DON'T BUY THIS GAME NOW! There are so many bugs! Wait for Black Friday or Christmas—your wallet will THANK YOU. It's not worth paying full price just to fill EA's bottomless pit of greed!",False,0,0,1132,1776588689,2026-04-19 08:51:29,0.9079,positive,False,2026-04-19,2026-04-13,N/A (not negative)
+223559003,Got it for $2.14 on sale and what a steal it was. I mostly play Career Mode and have previously played Fifa 23 and Pre Fifa 20 every Fifa for more than 200+ hrs or so. One thing different in Fifa 25 is the Flair shot is not overpowered anymore which is a good thing. Overall love the game <3,True,0,0,11804,1776538298,2026-04-18 18:51:38,0.891,positive,True,2026-04-18,2026-04-13,N/A (not negative)
+223544918,4ngu43h umbui34hgmu53hm g25hy79ym7eihgi7e5hugheuihiguy5,True,0,0,28169,1776527502,2026-04-18 15:51:42,0.0,neutral,False,2026-04-18,2026-04-13,N/A (not negative)
+223531481,How FC 25 and two other games from steam dissapear over night?,False,0,0,8127,1776517719,2026-04-18 13:08:39,0.0,neutral,False,2026-04-18,2026-04-13,N/A (not negative)
+223504665,My fav games i love it but some times net issu  i got,True,0,0,2394,1776489003,2026-04-18 05:10:03,0.5574,positive,True,2026-04-18,2026-04-13,N/A (not negative)
+223481173,All Fifa games are currently unplayable!,False,0,0,7568,1776461892,2026-04-17 21:38:12,0.0,neutral,False,2026-04-17,2026-04-13,N/A (not negative)
+223418380,fifa is the game which will never end,True,0,0,1013,1776400309,2026-04-17 04:31:49,0.0,neutral,False,2026-04-17,2026-04-13,N/A (not negative)
+223400465,"All I can smell is smegma. I don't remember how it started, but I know the smell of ♥♥♥♥ cheese. Don't ♥♥♥♥♥♥♥ ask me how I know that smell. I just know okay, has anyone had this before. I can't even get near my girlfriend anymore, she the stench has gotten to her too. 
+
+Someone do something. It smells.",False,0,0,255,1776375095,2026-04-16 21:31:35,0.9936,positive,False,2026-04-16,2026-04-13,N/A (not negative)
+223379336,Arsenal won a trophy in career mode unrealistic 0/10,False,2,1,3934,1776353818,2026-04-16 15:36:58,0.5719,positive,False,2026-04-16,2026-04-13,N/A (not negative)
+223312537,sometime scripted and make me frust,True,0,0,22464,1776265817,2026-04-15 15:10:17,0.0,neutral,False,2026-04-15,2026-04-13,N/A (not negative)
+223298598,"♥♥♥♥ ultimate team... career mode is good.................... defending is ass, very hard",True,0,0,21315,1776248365,2026-04-15 10:19:25,0.9478,positive,True,2026-04-15,2026-04-13,N/A (not negative)
+223239708,"Why is it still stuttering so much? Has EA done anything to optimize the game? It's borderline unplayable. And the game is SOOOO scripted that I dont even know where to begin. An example is if opponent has Anticipation trait, your pass will be intercepted by your player doing some weird pauses before he passes the ball even if you had pressed PASS long ago, and the opponent would come into the trajectory then your player will pass it to him and the game calls it the Anticipation. 
+
+I can live with the scripted nature of the game, barely, but the stuttering is what kills it. EA fix your game.
+",False,19,4,27510,1776171207,2026-04-14 12:53:27,-0.8,negative,True,2026-04-14,2026-04-13,Performance / optimization
+223227640,"every game is the same, just bought it because mijn cluppie(NAC) got promoted",False,0,0,12701,1776152370,2026-04-14 07:39:30,0.4215,positive,False,2026-04-14,2026-04-13,N/A (not negative)
+223199995,"fun in career mode 
+",True,0,0,14292,1776109776,2026-04-13 19:49:36,0.5106,positive,True,2026-04-13,2026-04-13,N/A (not negative)
+223185957,"A GREAT EXPERIENCE OF FOOTBALL , GOOD GRAPHICS , GOOD MOVEMENTS, AND THE BEST PART IS THE HYPERMOTION",True,0,0,4241,1776095348,2026-04-13 15:49:08,0.9586,positive,True,2026-04-13,2026-04-13,N/A (not negative)
+223154162,game is pretty good but needs to make the blue thing you run with in kickoff and make it on online friendlys please,True,0,0,3510,1776046915,2026-04-13 02:21:55,0.7184,positive,True,2026-04-13,2026-04-13,N/A (not negative)
+223151861,Lowkey felt some of my brain melt cause the letter inputs wouldn't work,False,0,0,104,1776043562,2026-04-13 01:26:02,0.0,neutral,False,2026-04-13,2026-04-13,N/A (not negative)
+223145241,"This is a beautiful game . The gameplay mechanics have been perfected. It feels very refined. Goals feel like reward after a good fight. This is a beautiful game . 
+",True,0,0,2200,1776034507,2026-04-12 22:55:07,0.9584,positive,True,2026-04-12,2026-04-06,N/A (not negative)
+223093670,you do your weekly...then you see rush 1 assist... you pass the ball to your teammate who is wide open infront of the goal... he misses...you rage...game crashes because of an unknown error code... you start it back up play some ultimate team...then you get cooked 12-2 and delete the game...and i still keep buying it every year,True,0,0,3502,1775988047,2026-04-12 10:00:47,-0.0772,negative,False,2026-04-12,2026-04-06,Monetization / value perception
+223042497,So damn glitchy. Game crashes so often when trying to play career mode,False,0,0,9424,1775931405,2026-04-11 18:16:45,-0.1513,negative,True,2026-04-11,2026-04-06,Performance / optimization
+223018878,why do my players only get worse at a higher difficulty instead of enemy players getting better?,False,0,0,2552,1775912185,2026-04-11 12:56:25,-0.7269,negative,True,2026-04-11,2026-04-06,Other / general complaint
+223009866,Glory Glory King Emyu,True,0,0,15559,1775902752,2026-04-11 10:19:12,0.7906,positive,True,2026-04-11,2026-04-06,N/A (not negative)
+222998526,"This game is thrash, too many bugs",False,0,0,36822,1775888237,2026-04-11 06:17:17,0.0,neutral,False,2026-04-11,2026-04-06,N/A (not negative)
+222993934,Same game different year,False,0,0,5940,1775882087,2026-04-11 04:34:47,0.0,neutral,False,2026-04-11,2026-04-06,N/A (not negative)
+222968609,"freezing all the time, ♥♥♥♥♥♥ menu design, ♥♥♥♥♥♥ gameplay, annoying to look at, slow, overpriced",False,0,0,6899,1775851328,2026-04-10 20:02:08,0.9944,positive,False,2026-04-10,2026-04-06,N/A (not negative)
+222963665,"How it posible , pace 99 hard to move and slow when using skll this fc25 trash fc series not recomended for buy , just skip it and buy fc26",False,0,0,2257,1775846680,2026-04-10 18:44:40,-0.1027,negative,True,2026-04-10,2026-04-06,Other / general complaint
+222962401,why the fu.k i cant play in carrer mode this discount in ultimate team icons don't disappear is alredy 2 days like this 09.04 - 10.04 2026,True,0,0,70668,1775845484,2026-04-10 18:24:44,0.2801,positive,True,2026-04-10,2026-04-06,N/A (not negative)
+222954223,play for few days but the apps not function,False,0,0,8810,1775838111,2026-04-10 16:21:51,0.1779,positive,False,2026-04-10,2026-04-06,N/A (not negative)
+222941371,"HUUUUGEE AMOUNT OF BUUUGS!!!!! GREEEN AND BLACK SCREEN, A LOT OF INCOMPATIBILITIES! NOT WORTH TO PAY IT!",False,0,0,4807,1775825993,2026-04-10 12:59:53,-0.3691,negative,True,2026-04-10,2026-04-06,Other / general complaint
+222922922,"after last loading screen update, my checkpoints don't work...not mentioning the countless bugs...",False,0,0,42702,1775797176,2026-04-10 04:59:36,0.0,neutral,False,2026-04-10,2026-04-06,N/A (not negative)
+222885974,vall baya iyi oyun fc26 oynamadim ama fc25 grafikleri ♥♥♥ iyi  tavsiye ederim,True,0,0,1656,1775751908,2026-04-09 16:25:08,0.9274,positive,True,2026-04-09,2026-04-06,N/A (not negative)
+222879060,"I think it's good as long as you don't touch the multiplayer. Overall though, it's just okay",False,0,0,44433,1775745330,2026-04-09 14:35:30,0.5859,positive,False,2026-04-09,2026-04-06,N/A (not negative)
+222863826,I LOVE PLAYING FC 25,True,0,0,70410,1775725858,2026-04-09 09:10:58,0.8159,positive,True,2026-04-09,2026-04-06,N/A (not negative)
+222862567,Another ♥♥♥♥♥♥♥ ea fc 25 i spent half a months wages on (16 year old),False,0,0,1828,1775723752,2026-04-09 08:35:52,0.9854,positive,False,2026-04-09,2026-04-06,N/A (not negative)
+222813142,give me back my mu team !!!!!!!,False,0,0,10170,1775660660,2026-04-08 15:04:20,0.0,neutral,False,2026-04-08,2026-04-06,N/A (not negative)
+222791269,i really like this game :p,True,0,0,2628,1775631172,2026-04-08 06:52:52,0.5849,positive,True,2026-04-08,2026-04-06,N/A (not negative)
+222774550,ANDA PARA EL ORTO ES UNA BOSTA ESTO,False,1,0,16938,1775604533,2026-04-07 23:28:53,0.0,neutral,False,2026-04-07,2026-04-06,N/A (not negative)
+222752535,I can guarantee only ♥♥♥♥♥♥♥ with sub 90 iq play this ♥♥♥♥♥♥♥ game. i hope your ♥♥♥♥♥♥ office burns to the ground EA.,False,1,0,16,1775581383,2026-04-07 17:03:03,0.9984,positive,False,2026-04-07,2026-04-06,N/A (not negative)
+222689027,"I just wanted to play a few games, but apparently the game is not even starting now... I spend 45 min trying to fix it, but yeah... I'm done with this series for good.",False,0,0,3851,1775501836,2026-04-06 18:57:16,0.81,positive,False,2026-04-06,2026-04-06,N/A (not negative)
+222687598,very godj game recomad ma frendji,True,0,0,8898,1775500537,2026-04-06 18:35:37,0.0,neutral,False,2026-04-06,2026-04-06,N/A (not negative)
+222680845,I know its repetitive as old versions but I like it,True,0,0,189,1775494586,2026-04-06 16:56:26,0.4118,positive,True,2026-04-06,2026-04-06,N/A (not negative)
+222674060,too much bug for career mode,False,0,0,16444,1775488758,2026-04-06 15:19:18,0.0,neutral,False,2026-04-06,2026-04-06,N/A (not negative)
+222673868,There's no goalkeeper in this game. Any shot taken from inside the penalty area goes straight into the net.,False,0,0,8785,1775488614,2026-04-06 15:16:54,-0.5106,negative,True,2026-04-06,2026-04-06,Other / general complaint
+222655798,"very buggy game, with annoying glitches like the stuterring or the launcher that won't launch the game
+
+i don't recommend buying it, It's not worth the price.",False,0,0,4485,1775470849,2026-04-06 10:20:49,-0.4545,negative,True,2026-04-06,2026-04-06,Bugs
+222597312,the game is too good,True,0,0,6234,1775407991,2026-04-05 16:53:11,0.4404,positive,True,2026-04-05,2026-03-30,N/A (not negative)
+222566704,"Why release a new game every year?
+",False,0,0,4826,1775381584,2026-04-05 09:33:04,0.0,neutral,False,2026-04-05,2026-03-30,N/A (not negative)
+222546521,"much better than fc 26 which is just an unoptimized slop 
+",True,0,0,4238,1775356597,2026-04-05 02:36:37,0.4404,positive,True,2026-04-05,2026-03-30,N/A (not negative)
+222531248,Fun. PLAY IT NOW DAMMIT!,True,0,0,3511,1775339346,2026-04-04 21:49:06,0.7734,positive,True,2026-04-04,2026-03-30,N/A (not negative)
+222482780,"Game sucks. Im playing on razer laptop, RTX 3060 ti, amd ryzen 9 6000 series, 15 gb ddr5 ram and still it lags and stutters. career mode sucks, and what i would like is retro teams but ea arent gonna do that eve though they have retro teams in 2k which is absurd. buy or torrent fifa 14 or 16 and use classic patch or other mods.",False,0,0,13676,1775299406,2026-04-04 10:43:26,-0.3818,negative,True,2026-04-04,2026-03-30,Performance / optimization
+222479368,Often had issue launching game. Do Not Recommend It.,False,0,0,773,1775295791,2026-04-04 09:43:11,-0.2755,negative,True,2026-04-04,2026-03-30,Other / general complaint
+222472848,Best football games,True,0,0,4384,1775288168,2026-04-04 07:36:08,0.6369,positive,True,2026-04-04,2026-03-30,N/A (not negative)
+222438434,the carrer mode is very nice and the graphics are good too,True,0,0,10465,1775249377,2026-04-03 20:49:37,0.7178,positive,True,2026-04-03,2026-03-30,N/A (not negative)
+222416755,♥♥♥♥ crashes every now and then.,False,0,0,10347,1775232000,2026-04-03 16:00:00,0.9571,positive,False,2026-04-03,2026-03-30,N/A (not negative)
+222394589,bro the girls cant runwwwwwwwwwwwwwwwww,False,0,0,422,1775211678,2026-04-03 10:21:18,0.0,neutral,False,2026-04-03,2026-03-30,N/A (not negative)
+222375738,i like fifa yeah,True,0,0,9655,1775186029,2026-04-03 03:13:49,0.5719,positive,True,2026-04-03,2026-03-30,N/A (not negative)
+222375536,"this game is absolutly good. physic, gameplay, and control is very good.",True,0,0,5120,1775185758,2026-04-03 03:09:18,0.7264,positive,True,2026-04-03,2026-03-30,N/A (not negative)
+222360779,GOOD GAME TYSM FOR MAKEING IT HAPPEN I KNOW THAT FC26,True,0,0,2320,1775167566,2026-04-02 22:06:06,0.4404,positive,True,2026-04-02,2026-03-30,N/A (not negative)
+222340541,best footbal pc game,True,0,0,4277,1775149297,2026-04-02 17:01:37,0.6369,positive,True,2026-04-02,2026-03-30,N/A (not negative)
+222334309,"It's optimized as sh*t!
+After only ONE MATCH, my PC gets too heat. Even with medium preset settings.
+Please, you have too much money. Why don't you try a little harder?",False,0,0,854,1775143783,2026-04-02 15:29:43,0.68,positive,False,2026-04-02,2026-03-30,N/A (not negative)
+222332213,best to play with gays,True,0,0,5088,1775142014,2026-04-02 15:00:14,0.765,positive,True,2026-04-02,2026-03-30,N/A (not negative)
+222289479,"for some reason.... this game just same as before, but i kept buying this game every year :V",True,0,0,270,1775086484,2026-04-01 23:34:44,0.0,neutral,False,2026-04-01,2026-03-30,N/A (not negative)
+222271098,good game and stuff innit bruv its just kinda fun dont ya think mate its good and extremely enjoyabvle i like career modes,True,1,0,6992,1775068553,2026-04-01 18:35:53,0.8903,positive,True,2026-04-01,2026-03-30,N/A (not negative)
+222256906,"THE WORST STREET FIGHTER GAME BY EA GAMES—WHERE YOU PULL OFF COMBO AFTER COMBO JUST TO RECEIVE A PASS AND TURN BACK!!!
+A total trash game where the laws of physics and stats are manipulated to rig the outcome. Nothing works the way it’s supposed to. It feels like trying to drink a cup of water with your foot instead of your hand. It's a blatant cash grab designed to milk money out of salty kids. This game is popular only because the gaming community mostly consists of children under 12.",False,1,0,15282,1775055756,2026-04-01 15:02:36,0.4168,positive,False,2026-04-01,2026-03-30,N/A (not negative)
+222219857,gorgeous love it,True,0,0,44959,1775005609,2026-04-01 01:06:49,0.8481,positive,True,2026-04-01,2026-03-30,N/A (not negative)
+222173347,"The games keeps frame dropping and lagging, very bad",False,1,0,3673,1774961173,2026-03-31 12:46:13,-0.7089,negative,True,2026-03-31,2026-03-30,Performance / optimization
+222121211,a new fc game yay,True,0,0,6764,1774895321,2026-03-30 18:28:41,0.5267,positive,True,2026-03-30,2026-03-30,N/A (not negative)
+222083816,"Pure grabage , tis so awful . The game crashes , EA servers are always on maintaince or there is some issue can't play online . The game freezes during half-time , loads of bugs and poorly optimized game .",False,1,0,3015,1774855751,2026-03-30 07:29:11,-0.4592,negative,True,2026-03-30,2026-03-30,Performance / optimization
+222083808,Appleslahhhhhh!!!!!,True,0,0,4762,1774855742,2026-03-30 07:29:02,0.0,neutral,False,2026-03-30,2026-03-30,N/A (not negative)
+222027123,"nice n good game
+",True,0,0,1535,1774798686,2026-03-29 15:38:06,0.6908,positive,True,2026-03-29,2026-03-23,N/A (not negative)
+221985070,"bad, encounter many bug in game and in training session",False,3,0,277,1774760971,2026-03-29 05:09:31,-0.5423,negative,True,2026-03-29,2026-03-23,Bugs
+221934696,"ts game genuinely ass icl, runs like shi",True,0,0,5077,1774716179,2026-03-28 16:42:59,-0.25,negative,False,2026-03-28,2026-03-23,Other / general complaint
+221917113,Yeah no wonder why i'm jobless,True,0,0,27494,1774703694,2026-03-28 13:14:54,0.0,neutral,False,2026-03-28,2026-03-23,N/A (not negative)
+221916028,good only with controller,True,0,0,3180,1774702802,2026-03-28 13:00:02,0.4404,positive,True,2026-03-28,2026-03-23,N/A (not negative)
+221888250,Suck bot teammate,False,0,0,2995,1774673263,2026-03-28 04:47:43,-0.4404,negative,True,2026-03-28,2026-03-23,Other / general complaint
+221872661,"Annual subscription to minimalistic graphic tweaks and transfers. Scripted piece of ♥♥♥♥ that is easily manipulated by spending 4-5 hours on YouTube learning the exact way of shooting and what pixel you should follow so the script is always the same on every attack. If you truly hate your life, buy the game
+
+P.S the AI is beyond ♥♥♥♥♥♥♥ at the highest level, it doesn't use any logic in its attacking football but rather spams passes and makes irrational and unpredictable moves of its players (theoretically your own players too).",False,0,0,248,1774656290,2026-03-28 00:04:50,0.9581,positive,False,2026-03-28,2026-03-23,N/A (not negative)
+221838676,staged and really unnecessary complex gameplay,False,0,0,6578,1774627679,2026-03-27 16:07:59,0.0,neutral,False,2026-03-27,2026-03-23,N/A (not negative)
+221815820,was better 20 years ago,False,0,0,4383,1774607345,2026-03-27 10:29:05,0.4404,positive,False,2026-03-27,2026-03-23,N/A (not negative)
+221754110,"marilah bersukan tangan
+",True,0,0,30493,1774540607,2026-03-26 15:56:47,0.0,neutral,False,2026-03-26,2026-03-23,N/A (not negative)
+221739998,overall nice game not well optimized but offers a nice  gameplay experiemce,True,0,0,6414,1774528827,2026-03-26 12:40:27,0.5351,positive,True,2026-03-26,2026-03-23,N/A (not negative)
+221737033,"This is like one of the best fifa games i have played.
+the first fifa i played was fifa 14 and after that i played 15,16,18,19,24,25,26 but fc25 is very good a 5/5 Game for me.",True,0,0,3984,1774525699,2026-03-26 11:48:19,0.8943,positive,True,2026-03-26,2026-03-23,N/A (not negative)
+221730965,u cant even open dis bruh ea GET OUT,False,0,1,4844,1774518455,2026-03-26 09:47:35,0.0,neutral,False,2026-03-26,2026-03-23,N/A (not negative)
+221698492,always problem launching N CONTROLLER NOT DETECT,False,0,0,42318,1774476165,2026-03-25 22:02:45,-0.4019,negative,True,2026-03-25,2026-03-23,Other / general complaint
+221581637,f******K asssssss ♥♥♥♥!!!!!!!!,False,0,0,4156,1774363713,2026-03-24 14:48:33,0.9636,positive,False,2026-03-24,2026-03-23,N/A (not negative)
+221572155,This game is  like Mi bombooo,True,1,0,18686,1774356079,2026-03-24 12:41:19,0.3612,positive,True,2026-03-24,2026-03-23,N/A (not negative)
+221534499,"I like that you can play has a female pro now
+",True,0,0,909,1774310436,2026-03-24 00:00:36,0.5994,positive,True,2026-03-24,2026-03-23,N/A (not negative)
+221492141,Loving this game fr,True,0,0,819,1774276848,2026-03-23 14:40:48,0.5994,positive,True,2026-03-23,2026-03-23,N/A (not negative)
+221470833,i better touch kids and go to prison rather than playing this ♥♥♥♥,False,1,0,99,1774255981,2026-03-23 08:53:01,0.9638,positive,False,2026-03-23,2026-03-23,N/A (not negative)
+221425398,love the career mode,True,2,0,2515,1774210048,2026-03-22 20:07:28,0.6369,positive,True,2026-03-22,2026-03-16,N/A (not negative)
+221409154,"this game is very fantastic and non boring game with realastic visual also but there is problem that you have too play with controller on it otherwise it will be very lenghty for you.
+",True,0,0,483,1774199857,2026-03-22 17:17:37,0.0891,positive,True,2026-03-22,2026-03-16,N/A (not negative)
+221391561,VERY VERY GOOD GAME HIGHLY RECCOMDED BY ME I PLAYED 110 HRS,True,0,0,9391,1774189518,2026-03-22 14:25:18,0.8679,positive,True,2026-03-22,2026-03-16,N/A (not negative)
+221383253,THE CAMERA BUG AT IN GAME SET PIECES TRAINING. HOW DO I FIX IT,False,0,0,776,1774184246,2026-03-22 12:57:26,0.0,neutral,False,2026-03-22,2026-03-16,N/A (not negative)
+221352440,"Yeah, this is game still stable at server",True,2,0,2548,1774158665,2026-03-22 05:51:05,0.5267,positive,True,2026-03-22,2026-03-16,N/A (not negative)
+221307169,i hate this game. i threw my newborn infant because i lost to real madrid.,False,2,1,11183,1774121639,2026-03-21 19:33:59,-0.7184,negative,True,2026-03-21,2026-03-16,Other / general complaint
+221300908,"Are EA guys just making money? The gameplay is so boring and unrealistic, the movements and the referees' decisions are not fixed, they are just focused on making money. The game is very laggy for users, there are too many bugs, and there are no significant improvements. I will not buy any more FC series released by EA.",False,1,0,16760,1774117690,2026-03-21 18:28:10,-0.4488,negative,True,2026-03-21,2026-03-16,Monetization / value perception
+221249861,"great but has many glitches
+",True,1,0,2910,1774084231,2026-03-21 09:10:31,0.3716,positive,True,2026-03-21,2026-03-16,N/A (not negative)
+221226289,"full of bugs, they ruined the game",False,0,0,4613,1774062898,2026-03-21 03:14:58,-0.4767,negative,True,2026-03-21,2026-03-16,Bugs
+221209087,"Worst game i played in a long long time.Dont recommend buying it unless a sale.Ai defending is horrible,you get past a defender and suddenly hes just on you 2 sec later,cant driblle past a ai defender like bro tf you mean i got 99 dri, and 99 pac mbappe who cant even driblle past a leh poznan defender who has a family of 4 waiting to feed them .Do i even have to mention the glitches?0 out of 10 honeslty...",False,15,2,28750,1774048106,2026-03-20 23:08:26,0.5423,positive,False,2026-03-20,2026-03-16,N/A (not negative)
+221137570,No more mod updates needed — just sit back and enjoy career mode,True,0,0,31516,1774001860,2026-03-20 10:17:40,0.25,positive,True,2026-03-20,2026-03-16,N/A (not negative)
+221105192,PENALTY EL FAVOR DE REAL MADRID,True,0,1,15568,1773975495,2026-03-20 02:58:15,-0.0772,negative,False,2026-03-20,2026-03-16,Other / general complaint
+221075662,"its fun if your're just a football fans or just a gamer, but if you're both, spending some times in this game can sometimes be annoying. i dont even talk bout the fut, the singleplayer mode is kinda mid considering it has a lot of potential (manager and player career mode) shoulda focus more on that. but then again, if you're just a gamer who want to play fut or football fans who just want to play your fav team, its still enjoyable",True,0,0,3652,1773950436,2026-03-19 20:00:36,0.9267,positive,True,2026-03-19,2026-03-16,N/A (not negative)
+221053585,"lagi asik2 maen fc, sesuai nama xixixi",False,0,0,7711,1773931380,2026-03-19 14:43:00,0.0,neutral,False,2026-03-19,2026-03-16,N/A (not negative)
+221045465,"I connect my dog's poop with two wires, and it has less bugs than this game.",False,0,0,36466,1773923015,2026-03-19 12:23:35,0.0,neutral,False,2026-03-19,2026-03-16,N/A (not negative)
+221000982,"This is the worst game in my library. The matchmaking is terrible it constantly pairs new players with experienced ones, making it too difficult to enjoy.",False,1,0,383,1773862780,2026-03-18 19:39:40,-0.7579,negative,True,2026-03-18,2026-03-16,Other / general complaint
+220977360,i regret everything about this damn game and this damn franchise,False,0,0,1603,1773839847,2026-03-18 13:17:27,-0.8422,negative,True,2026-03-18,2026-03-16,Other / general complaint
+220974198,"Very Awful optimization
+1/10",False,0,0,2267,1773836299,2026-03-18 12:18:19,-0.1065,negative,True,2026-03-18,2026-03-16,Performance / optimization
+220960104,"Reinstall 3 times, still couldn't launch the game. Nice one EA",False,0,0,3835,1773813868,2026-03-18 06:04:28,0.4215,positive,False,2026-03-18,2026-03-16,N/A (not negative)
+220837353,best game for me,True,0,0,10236,1773683530,2026-03-16 17:52:10,0.6369,positive,True,2026-03-16,2026-03-16,N/A (not negative)
+220835679,one of the best game ever,True,0,0,3443,1773682108,2026-03-16 17:28:28,0.6369,positive,True,2026-03-16,2026-03-16,N/A (not negative)
+220798727,"amazing game very good controls and exactly like real life 
+",True,0,0,3688,1773633726,2026-03-16 04:02:06,0.8588,positive,True,2026-03-16,2026-03-16,N/A (not negative)
+220787402,This game has ASR ASRoma glory to Rome,True,0,0,105,1773618889,2026-03-15 23:54:49,0.5423,positive,True,2026-03-15,2026-03-09,N/A (not negative)
+220757386,"GREAT GAME !!!
+ONE OF THE FEW COUCH CO-OPS GAMES I LOVE TO PLAY WITH MY FRIENDS
+CAREER MODE IS ACTUALLY BEAUTIFUL
+",True,0,0,3062,1773593557,2026-03-15 16:52:37,0.9757,positive,True,2026-03-15,2026-03-09,N/A (not negative)
+220743933,You want me to remove Deamon tools or? I only play off line. ♥♥♥♥ you lol.,False,0,0,347,1773583362,2026-03-15 14:02:42,0.9729,positive,False,2026-03-15,2026-03-09,N/A (not negative)
+220721946,"fantastic game
+",True,0,0,6501,1773561850,2026-03-15 08:04:10,0.5574,positive,True,2026-03-15,2026-03-09,N/A (not negative)
+220676835,"EA Sports FC 25 proves innovation is overrated: same gameplay, new menus, pricier packs, and the annual reminder that hope springs eternal every September again. ⚽😅",True,0,1,11194,1773515045,2026-03-14 19:04:05,0.7906,positive,True,2026-03-14,2026-03-09,N/A (not negative)
+220567298,"game bagus yang didukung dengan grafik maksimal, jadinya topp",True,0,1,3554,1773410670,2026-03-13 14:04:30,0.0,neutral,False,2026-03-13,2026-03-09,N/A (not negative)
+220471302,"Almost perfect. Still a lot of improvement to do. But overall a great game
+(HOW IS IT STILL OFTEN STUCK AT SPLASH SCREEN)",True,0,0,31823,1773290867,2026-03-12 04:47:47,0.7394,positive,True,2026-03-12,2026-03-09,N/A (not negative)
+220442758,Any EAFC (FIFA) games look alike for years now. But somehow EAFC25 made something different than the previous games so I decided to make another EAFC game purchase. Recommend it totally,True,0,0,7283,1773256552,2026-03-11 19:15:52,0.5023,positive,True,2026-03-11,2026-03-09,N/A (not negative)
+220440510,my game sometimes it automatically crashes please fix it,True,0,1,14865,1773254343,2026-03-11 18:39:03,0.3182,positive,True,2026-03-11,2026-03-09,N/A (not negative)
+220423276,"Don't got much to say, its FC 25 and that's all i can say since the only thing i've done in this game is crank shot power to 100% and PowerShot from half-field in the hopes of making a mega goal",True,0,0,637,1773238296,2026-03-11 14:11:36,0.4215,positive,True,2026-03-11,2026-03-09,N/A (not negative)
+220383806,amazing game bc benny cant touch me innit unless he uses bayern (op team with best gk and st),True,0,0,8446,1773183153,2026-03-10 22:52:33,0.8402,positive,True,2026-03-10,2026-03-09,N/A (not negative)
+220367776,One of the worst football game ever created.,False,0,0,2934,1773167471,2026-03-10 18:31:11,-0.4767,negative,True,2026-03-10,2026-03-09,Other / general complaint
+220362040,"Pretty garbage. The gameplay is slow and clunky, players don't make runs when their are gaps of open space, the game often feels scripted and fake. FIFA 23 was better :/",False,21,2,10372,1773162326,2026-03-10 17:05:26,0.1531,positive,False,2026-03-10,2026-03-09,N/A (not negative)
+220326428,Gameplay is good. Mechanics of this game feels realistic and the graphics are decent,True,0,1,7118,1773117771,2026-03-10 04:42:51,0.4404,positive,True,2026-03-10,2026-03-09,N/A (not negative)
+220265275,WORSTEST BESTEST GAME EVER.....RELEASING THE SAME ♥♥♥♥ EVERY SINGLE YEAR LESSGOOOO,True,0,0,15407,1773055023,2026-03-09 11:17:03,0.9571,positive,True,2026-03-09,2026-03-09,N/A (not negative)
+220253156,well its the same game,False,0,0,1943,1773038277,2026-03-09 06:37:57,0.2732,positive,False,2026-03-09,2026-03-09,N/A (not negative)
+220218762,One of the best games,True,0,0,22510,1773001917,2026-03-08 20:31:57,0.6369,positive,True,2026-03-08,2026-03-02,N/A (not negative)
+220203998,Cool tho takes time to start seems slow while starting then its fine,True,0,0,371,1772991443,2026-03-08 17:37:23,0.4767,positive,True,2026-03-08,2026-03-02,N/A (not negative)
+220202272,EA should be ashamed for failing to deliver and expand the Game Mechanics without widening the criteria of Gameplay and instead making Game unnecessarily bulky by only Graphical Improvements through all these years,False,11,0,822,1772990200,2026-03-08 17:16:40,-0.4215,negative,True,2026-03-08,2026-03-02,Gameplay quality
+220155733,just look at my play time hours and you will know its a 10/10 game,True,0,0,60781,1772950460,2026-03-08 06:14:20,0.34,positive,True,2026-03-08,2026-03-02,N/A (not negative)
+220122039,"this game is worthless for pc players...no matter how many yt videos u see this game is not optimised for pc, total money waste......once u load into game its playable for 3 mins at max...after it high level delay and slow motion gameplay is on.....other fc/ fifa are way way better than this ♥♥♥♥♥♥♥ for PC.",False,1,0,11224,1772918777,2026-03-07 21:26:17,0.9817,positive,False,2026-03-07,2026-03-02,N/A (not negative)
+220092245,my favorite game of all time,True,0,0,94269,1772898044,2026-03-07 15:40:44,0.4588,positive,True,2026-03-07,2026-03-02,N/A (not negative)
+220085910,nice game but annoying sometimes,True,1,0,2161,1772893731,2026-03-07 14:28:51,-0.3919,negative,False,2026-03-07,2026-03-02,Other / general complaint
+220031241,Playing this after Fifa 23. Really like playstyles and more tactical game. Really like it.,True,0,0,8759,1772842524,2026-03-07 00:15:24,0.7496,positive,True,2026-03-07,2026-03-02,N/A (not negative)
+220026581,"EA SPORTS FC 25 is a good football simulation with smoother gameplay and better tactics, but it doesn’t reinvent the series. If you enjoy football games or play Ultimate Team regularly, it’s still one of the best options available. Critics generally gave it favorable reviews, and it even won Best Sports/Racing Game at The Game Awards 2024.
+
+⭐ Rating: 7.5 / 10
+A solid football game with better realism and new modes, but not a massive upgrade from previous entries.",True,0,1,763,1772838222,2026-03-06 23:03:42,0.9912,positive,True,2026-03-06,2026-03-02,N/A (not negative)
+219990563,okaish with friends,True,0,0,3610,1772811859,2026-03-06 15:44:19,0.4767,positive,True,2026-03-06,2026-03-02,N/A (not negative)
+219974846,"i love the game
+",True,0,0,6691,1772799816,2026-03-06 12:23:36,0.6369,positive,True,2026-03-06,2026-03-02,N/A (not negative)
+219971045,rage inducing just what i need,True,0,0,7703,1772796071,2026-03-06 11:21:11,-0.5574,negative,False,2026-03-06,2026-03-02,Other / general complaint
+219970503,Not recommended.,False,0,0,2312,1772795530,2026-03-06 11:12:10,-0.1511,negative,True,2026-03-06,2026-03-02,Other / general complaint
+219914810,"EA Sports FC 25 is a fantastic evolution of the football simulation series, offering a more realistic and rewarding experience than ever before. The slower, tactical gameplay makes matches feel authentic, giving players the chance to build plays with precision rather than relying on arcade-style speed. Career mode has been expanded with smarter AI, deeper team management, and more meaningful rivalries, making progression feel immersive and personal. The addition of Hypermotion V and FC IQ technology enhances animations and player behavior, creating lifelike movement and smarter decision-making on the pitch. Palm City may not be here, but the stadiums and atmosphere are vibrant, capturing the thrill of real football. While minor bugs and clunky menus remain, the overall package is polished, strategic, and endlessly fun. FC 25 is a must-play for fans who want football that feels closer to the real thing.",True,0,0,1193,1772742546,2026-03-05 20:29:06,0.9763,positive,True,2026-03-05,2026-03-02,N/A (not negative)
+219873687,love it.......................,True,0,0,884,1772709287,2026-03-05 11:14:47,0.6369,positive,True,2026-03-05,2026-03-02,N/A (not negative)
+219864271,I enjoy playing it to pass the time and improve bit by bit.,True,0,0,2220,1772697052,2026-03-05 07:50:52,0.7845,positive,True,2026-03-05,2026-03-02,N/A (not negative)
+219811884,just play with u friend and enjoy this game,True,1,0,313,1772643450,2026-03-04 16:57:30,0.8316,positive,True,2026-03-04,2026-03-02,N/A (not negative)
+219784977,Banger game if you are going to play manager career mode,True,0,0,13820,1772621873,2026-03-04 10:57:53,0.34,positive,True,2026-03-04,2026-03-02,N/A (not negative)
+219720750,I spent 11 hours on the tutorial. Worth my money if you ask me,True,0,0,783,1772556859,2026-03-03 16:54:19,0.2263,positive,True,2026-03-03,2026-03-02,N/A (not negative)
+219710185,"ronaldo joined derby county, very sexy",True,1,0,5923,1772547174,2026-03-03 14:12:54,0.5709,positive,True,2026-03-03,2026-03-02,N/A (not negative)
+219698979,"good game. has unnecessary graphics though. fifa 22 is much better,",True,0,0,6714,1772533057,2026-03-03 10:17:37,0.7003,positive,True,2026-03-03,2026-03-02,N/A (not negative)
+219691357,"its a great game
+",True,0,0,6004,1772520917,2026-03-03 06:55:17,0.6249,positive,True,2026-03-03,2026-03-02,N/A (not negative)
+219624385,"Gameplay feels off, actually worse than fc 24 if that is even possible",False,1,0,2163,1772447715,2026-03-02 10:35:15,-0.4767,negative,True,2026-03-02,2026-03-02,Gameplay quality
+219593926,"More polished and optimized than 24. But FIFA being FIFA is janky and clunky at the worst possible moments. If you are a casual player, you will be fine with it. If you are a hardcore gamer, please stay away from this.",True,0,0,14938,1772408686,2026-03-01 23:44:46,0.21,positive,True,2026-03-01,2026-02-23,N/A (not negative)
+219566131,"EA FC 25 looks better, feels smoother, but still brings the same mix of fun and frustration.
+
+Career Mode is enjoyable, Ultimate Team is addictive (and sometimes painful 💀), and gameplay can feel great—until it suddenly doesn’t.
+
+Winning feels amazing. Losing feels personal.
+
+Yeah, there are issues—servers, scripting debates, and grind—but somehow you still come back for “one more match.”
+
+You don’t just play FC…
+you suffer and celebrate at the same time.
+
+⭐ Fun, frustrating, and impossible to quit. 8/10",True,0,0,598,1772387457,2026-03-01 17:50:57,0.9473,positive,True,2026-03-01,2026-02-23,N/A (not negative)
+219479740,Worst EA football/soccer game made,False,1,0,177899,1772313215,2026-02-28 21:13:35,-0.6249,negative,True,2026-02-28,2026-02-23,Other / general complaint
+219464563,"jebem toto velmi
+",False,0,0,6808,1772302507,2026-02-28 18:15:07,0.0,neutral,False,2026-02-28,2026-02-23,N/A (not negative)
+219399986,yes but u might crash out once in a while,True,0,0,18493,1772244812,2026-02-28 02:13:32,-0.4019,negative,False,2026-02-28,2026-02-23,Performance / optimization
+219385453,good gamme download time a bit hard tho plan ahead .  play bayern,True,0,0,14599,1772230979,2026-02-27 22:22:59,0.5994,positive,True,2026-02-27,2026-02-23,N/A (not negative)
+219345837,"♥♥♥♥♥♥ p2w game, if you have a ♥♥♥♥♥♥ network then you will lose most games. Unlocking the transfer market in this game is also near impossible to do unless you play against ai all the time
+",False,0,0,6591,1772199387,2026-02-27 13:36:27,0.9949,positive,False,2026-02-27,2026-02-23,N/A (not negative)
+219309895,"Thanks EA!
+Your trashy cloud save system and even more awful in-game save system in this game just destroyed my whole 150 hours career saves and configs 
+Every year instead of improving the career mode, you always manage to change something no one asked for
+Players prices are completely absurd making it impossible to buy great young prospects 
+What is the logic of lesser teams like sunderland and others offering 300 milions for a player
+The UI is just so awful to navigate compared to the old ones
+The social media is a cool feature but the news were way cooler
+The hypermotion scenes, more often than not, are super distracting mid game
+No one actually cares about Fabrizio Romano in the game
+I don't need 4 warnings saying that I'm playing offline and that I won't be able to have some crap you guys try to offer
+Please Guys just focus on making a good game that people actualy want to play to have fun, not this half baked crap you guys try to sell every year",False,1,0,11857,1772156452,2026-02-27 01:40:52,0.9417,positive,False,2026-02-27,2026-02-23,N/A (not negative)
+219295702,the best game ever,True,1,0,9383,1772139297,2026-02-26 20:54:57,0.6369,positive,True,2026-02-26,2026-02-23,N/A (not negative)
+219262330,"IT LAGS AFTER PLAYING ONE GAME, IT NEEDS TO RESTART EVERY SINGLE TIME AND HAS BAD BUGS.",False,0,0,1290,1772106520,2026-02-26 11:48:40,-0.6369,negative,True,2026-02-26,2026-02-23,Performance / optimization
+219251223,gameplay is amazing,True,0,0,24426,1772089768,2026-02-26 07:09:28,0.5859,positive,True,2026-02-26,2026-02-23,N/A (not negative)
+219213069,garbage scripted trash,False,0,0,3008,1772042610,2026-02-25 18:03:30,0.0,neutral,False,2026-02-25,2026-02-23,N/A (not negative)
+219209324,"While I agree it is the best game in the market rn, that says more about the sorry state of PES than the quality of EA FC itself.",False,0,0,2969,1772039101,2026-02-25 17:05:01,0.73,positive,False,2026-02-25,2026-02-23,N/A (not negative)
+219206623,The co op matching algorithm is really worst,False,0,0,2134,1772036550,2026-02-25 16:22:30,-0.659,negative,True,2026-02-25,2026-02-23,Other / general complaint
+219193425,tak best langsung,False,0,0,1462,1772023695,2026-02-25 12:48:15,0.6369,positive,False,2026-02-25,2026-02-23,N/A (not negative)
+219189036,Good to rage-bait sensitive people like D.A,True,0,0,925,1772018221,2026-02-25 11:17:01,0.6597,positive,True,2026-02-25,2026-02-23,N/A (not negative)
+219159927,Really really bad,False,0,0,37570,1771978555,2026-02-25 00:15:55,-0.6214,negative,True,2026-02-25,2026-02-23,Other / general complaint
+219152545,"love this game, have fun everyday",True,0,0,9918,1771971621,2026-02-24 22:20:21,0.8176,positive,True,2026-02-24,2026-02-23,N/A (not negative)
